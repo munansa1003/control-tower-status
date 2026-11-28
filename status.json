@@ -49,7 +49,7 @@
       "id": "control-tower",
       "name": "Control Tower",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 09:32",
+      "note": "마지막 커밋 11/27 · CI 초록 · 배포 정상 09:32",
       "repoUrl": "https://github.com/munansa1003/control-tower",
       "commits": [
         {
@@ -92,7 +92,7 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "오늘 1커밋 · CI 초록 · 배포 정상 12:55",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 12:55",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
@@ -230,10 +230,10 @@
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "453306c527e3e79f557d97639be86862a8885734",
-          "message": "chore(news): 2026-11-28 다이제스트 자동 생성",
-          "at": "2026-11-27T18:44:51Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/453306c527e3e79f557d97639be86862a8885734"
+          "sha": "950f982838a70a9438be684d71d983acbf30068d",
+          "message": "chore(news): 2026-11-29 다이제스트 자동 생성",
+          "at": "2026-11-28T18:44:50Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/950f982838a70a9438be684d71d983acbf30068d"
         }
       ],
       "ci": {
@@ -241,12 +241,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-11-27T18:44:54.808Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/BhZTFZAuQBon82iFAp3hdqendXmh"
+        "at": "2026-11-28T18:44:54.335Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/GeRVGvMYwVGoU2nhfd4eBPCJuwM7"
       }
     }
   ],
-  "lastRunAt": "2026-11-28T13:11:05.078Z",
+  "lastRunAt": "2026-11-28T21:00:09.359Z",
   "sources": [
     {
       "source": "github",
