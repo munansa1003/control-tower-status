@@ -74,7 +74,7 @@
       "id": "estate-ledger",
       "name": "Estate Ledger",
       "status": "ok",
-      "note": "오늘 1커밋",
+      "note": "마지막 커밋 어제",
       "repoUrl": "https://github.com/munansa1003/estate-ledger",
       "commits": [
         {
@@ -226,20 +226,14 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 2커밋 · 배포 정상 16:23",
+      "note": "오늘 1커밋 · 배포 정상 03:45",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "43f49fa53882e4cc0763cee37cbb7bd60f1d71f8",
-          "message": "chore(news): 2026-11-30 석간 자동 생성",
-          "at": "2026-11-30T07:23:42Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/43f49fa53882e4cc0763cee37cbb7bd60f1d71f8"
-        },
-        {
-          "sha": "e9eac3dc7e1b7e66a3c8629ca6582c2867b319d9",
-          "message": "chore(news): 2026-11-30 다이제스트 자동 생성",
-          "at": "2026-11-29T18:45:28Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/e9eac3dc7e1b7e66a3c8629ca6582c2867b319d9"
+          "sha": "97773e38a56ca740ee690abb3c88bcec3ef1254d",
+          "message": "chore(news): 2026-12-01 다이제스트 자동 생성",
+          "at": "2026-11-30T18:45:42Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/97773e38a56ca740ee690abb3c88bcec3ef1254d"
         }
       ],
       "ci": {
@@ -247,12 +241,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-11-30T07:23:45.625Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/6FiqUczWSE8UsJZjbjeQKvTTLW4N"
+        "at": "2026-11-30T18:45:45.820Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/5aBy1Rfq1uJVdhKVs2TyMG56tx4E"
       }
     }
   ],
-  "lastRunAt": "2026-11-30T11:47:59.590Z",
+  "lastRunAt": "2026-12-01T02:28:26.388Z",
   "sources": [
     {
       "source": "github",
