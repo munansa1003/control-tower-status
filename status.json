@@ -4,25 +4,25 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 11/15 · CI 초록 · 배포 정상 08:47",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 14:18",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "9bdd0cb83785873d1184e4f32e50a49f810d9255",
-          "message": "Merge pull request #208 from munansa1003/docs/merge-rule-chat-1115",
-          "at": "2026-11-14T23:47:19Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/9bdd0cb83785873d1184e4f32e50a49f810d9255"
+          "sha": "27eb9ecfb0913d54256917416cb81284fb8063b1",
+          "message": "Merge pull request #196 from munansa1003/dependabot/npm_and_yarn/server/server-minor-patch-958c4a5d30",
+          "at": "2026-12-02T05:18:17Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/27eb9ecfb0913d54256917416cb81284fb8063b1"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/43654971768",
-        "at": "2026-11-14T23:47:22Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/46816133696",
+        "at": "2026-12-02T05:18:22Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-11-14T23:47:22.888Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/mYXG3sM96nqCJdLzuSg4dcfrx2PJ"
+        "at": "2026-12-02T05:18:21.665Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/9NYDD7YEcaeZ9vfGA8vHWxtsaBf6"
       }
     },
     {
@@ -226,14 +226,14 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 1커밋 · 배포 정상 03:45",
+      "note": "오늘 1커밋 · 배포 정상 00:40",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "ab9ffe28e8c0667f3517ee6f5f8e812a7adbddee",
-          "message": "chore(news): 2026-12-02 다이제스트 자동 생성",
-          "at": "2026-12-01T18:45:50Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/ab9ffe28e8c0667f3517ee6f5f8e812a7adbddee"
+          "sha": "bb9cf00667a15c6286db210d12718186b20151f8",
+          "message": "chore(news): 2026-12-03 다이제스트 자동 생성",
+          "at": "2026-12-02T15:40:09Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/bb9cf00667a15c6286db210d12718186b20151f8"
         }
       ],
       "ci": {
@@ -241,12 +241,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-01T18:45:53.830Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/2nYXH2mgGNKzeXHL5QHb1J6Q1UDb"
+        "at": "2026-12-02T15:40:14.140Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/FN4MmkxSVs2Qw3JTEtx12iKW1Xpq"
       }
     }
   ],
-  "lastRunAt": "2026-12-01T21:25:34.932Z",
+  "lastRunAt": "2026-12-02T17:32:19.173Z",
   "sources": [
     {
       "source": "github",
