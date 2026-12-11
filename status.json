@@ -4,84 +4,126 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 14:18",
+      "note": "오늘 17커밋 · CI 초록 · 배포 정상 13:37",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "27eb9ecfb0913d54256917416cb81284fb8063b1",
-          "message": "Merge pull request #196 from munansa1003/dependabot/npm_and_yarn/server/server-minor-patch-958c4a5d30",
-          "at": "2026-12-02T05:18:17Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/27eb9ecfb0913d54256917416cb81284fb8063b1"
+          "sha": "3129608fff79d9aae25ec5c83f78a3cc8d312d09",
+          "message": "Merge pull request #252 from munansa1003/claude/project-thread-9r5lop",
+          "at": "2026-12-11T04:37:25Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/3129608fff79d9aae25ec5c83f78a3cc8d312d09"
+        },
+        {
+          "sha": "3e7d55143520a55963f2a16f7644cca052538d84",
+          "message": "fix(tax-ledger): PR #252 감사 반영 — F1 값 빠짐 · 큰 PDF 일부 실패 · F2 로그 가림 · F3 감사 op · F5 회차 닫기 · F6 잠금 실패 · F7 회차 칸 · F9 시험 보강",
+          "at": "2026-12-11T02:43:43Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/3e7d55143520a55963f2a16f7644cca052538d84"
+        },
+        {
+          "sha": "21bd46738fe3425c251c1c636579eac4269896c1",
+          "message": "feat(tax-ledger): 원장 PR-2 수집기 연결 — PC 전용 수집기 라우트 · 동기화 스크립트 · R1/R2 · API 14",
+          "at": "2026-12-11T00:40:28Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/21bd46738fe3425c251c1c636579eac4269896c1"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/46816133696",
-        "at": "2026-12-02T05:18:22Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/48714627566",
+        "at": "2026-12-11T04:37:29Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-02T05:18:21.665Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/9NYDD7YEcaeZ9vfGA8vHWxtsaBf6"
+        "at": "2026-12-11T04:37:28.677Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/4vFxh3pDzDrdQ2pFZ9ypLF9x3TLK"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "마지막 커밋 11/25 · CI 초록",
+      "note": "오늘 7커밋 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
-          "sha": "b933cae1d518a5dbbae571cd21507c6231a32b4f",
-          "message": "feat(stock): PISTON 등급(A/B/C)별 입고 · 출고 — 주문서별 묶음 (세대 20 → 21)",
-          "at": "2026-11-25T01:58:39Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/b933cae1d518a5dbbae571cd21507c6231a32b4f"
+          "sha": "221d77aee8e1df1c3ffa31efe739fc0e8af8fd59",
+          "message": "docs: 12-10 배포 기록",
+          "at": "2026-12-11T04:37:26Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/221d77aee8e1df1c3ffa31efe739fc0e8af8fd59"
+        },
+        {
+          "sha": "5a4c754e41fb20178375ecf9c187df308afa9eb7",
+          "message": "Merge pull request #2 from munansa1003/ci/gitleaks-ignore",
+          "at": "2026-12-11T02:40:00Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/5a4c754e41fb20178375ecf9c187df308afa9eb7"
+        },
+        {
+          "sha": "611827aa07d19cb88963d74d7319f45f064e5965",
+          "message": "ci: 첫 수동 실행(#313)이 잡은 빨강 둘 고침 — CRLF 에 약한 배선 시험 · 전체 이력 스캔의 오탐",
+          "at": "2026-12-11T00:42:59Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/611827aa07d19cb88963d74d7319f45f064e5965"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/45718576016",
-        "at": "2026-11-25T23:05:20Z"
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/48715767953",
+        "at": "2026-12-11T04:46:44Z"
       }
     },
     {
       "id": "control-tower",
       "name": "Control Tower",
       "status": "ok",
-      "note": "마지막 커밋 11/27 · CI 초록 · 배포 정상 09:32",
+      "note": "오늘 3커밋 · CI 초록 · 배포 정상 13:36",
       "repoUrl": "https://github.com/munansa1003/control-tower",
       "commits": [
         {
-          "sha": "e997df00fa7d014568ec8bca030d39bf468c3e60",
-          "message": "fix(startup): 재부팅 후 감독이 터미널 창과 함께 죽지 않게 (#9)",
-          "at": "2026-11-27T00:32:50Z",
-          "url": "https://github.com/munansa1003/control-tower/commit/e997df00fa7d014568ec8bca030d39bf468c3e60"
+          "sha": "69308616424b6934bb05336060485ab9caf4065c",
+          "message": "Merge pull request #17 from munansa1003/ci/actions-cost-trim",
+          "at": "2026-12-10T23:20:35Z",
+          "url": "https://github.com/munansa1003/control-tower/commit/69308616424b6934bb05336060485ab9caf4065c"
+        },
+        {
+          "sha": "7ed58b4eb1b7c6539fc955c8abe80e1fceaa653b",
+          "message": "ci: 가지 push 에서는 돌지 않게 — main push 와 PR 만 (Actions 분 줄이기)",
+          "at": "2026-12-10T22:08:19Z",
+          "url": "https://github.com/munansa1003/control-tower/commit/7ed58b4eb1b7c6539fc955c8abe80e1fceaa653b"
+        },
+        {
+          "sha": "525289db6759cfcd0e9947f883077afc5cc2ec27",
+          "message": "ci: 보호경로 감시 워크플로 보완 (대상 변경 PR · 목록 누락 · 폴더 자리 파일) (#14)",
+          "at": "2026-12-10T20:32:50Z",
+          "url": "https://github.com/munansa1003/control-tower/commit/525289db6759cfcd0e9947f883077afc5cc2ec27"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/control-tower/actions/runs/45917350492",
-        "at": "2026-11-27T00:32:53Z"
+        "url": "https://github.com/munansa1003/control-tower/actions/runs/48671430041",
+        "at": "2026-12-10T23:20:38Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-11-27T00:32:54.473Z",
-        "url": "https://vercel.com/munansa-2761s-projects/control-tower/6KRC3osAnaq4tctMo69knTpnd1vi"
+        "at": "2026-12-11T04:36:23.042Z",
+        "url": "https://vercel.com/munansa-2761s-projects/control-tower/F5PNNZAfmWwRhY2JaJJJza5GAsow"
       }
     },
     {
       "id": "estate-ledger",
       "name": "Estate Ledger",
       "status": "ok",
-      "note": "마지막 커밋 11/30",
+      "note": "오늘 2커밋",
       "repoUrl": "https://github.com/munansa1003/estate-ledger",
       "commits": [
         {
-          "sha": "de0e7aead9ca1bb45950073c7c6a96e5a11ec845",
-          "message": "chore: weekly digest inbox (2026-11-30)",
-          "at": "2026-11-30T02:27:56Z",
-          "url": "https://github.com/munansa1003/estate-ledger/commit/de0e7aead9ca1bb45950073c7c6a96e5a11ec845"
+          "sha": "bb1ed3c080595dffe8ffb30196ffd6e7d156c058",
+          "message": "Merge pull request #7 from munansa1003/ci/slim-runner",
+          "at": "2026-12-10T23:14:51Z",
+          "url": "https://github.com/munansa1003/estate-ledger/commit/bb1ed3c080595dffe8ffb30196ffd6e7d156c058"
+        },
+        {
+          "sha": "cf4605594d366508d8610b32fde3c555b5dced24",
+          "message": "ci: 예약 작업 둘을 1코어 러너(ubuntu-slim)로 (Actions 분 줄이기)",
+          "at": "2026-12-10T22:10:40Z",
+          "url": "https://github.com/munansa1003/estate-ledger/commit/cf4605594d366508d8610b32fde3c555b5dced24"
         }
       ],
       "ci": {
@@ -92,39 +134,51 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "마지막 커밋 11/28 · CI 초록 · 배포 정상 12:55",
+      "note": "오늘 8커밋 · CI 초록 · 배포 정상 08:21",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
-          "sha": "496baef5634dfe35d5a4adc15b52ce883cd19f01",
-          "message": "chore(screen): weekly refresh 2026-11-28T03:55:00Z",
-          "at": "2026-11-28T03:55:00Z",
-          "url": "https://github.com/munansa1003/us-value-lab/commit/496baef5634dfe35d5a4adc15b52ce883cd19f01"
+          "sha": "263e5c06dd7178054454d275b9be2d99e774a9fc",
+          "message": "Merge pull request #65 from munansa1003/claude/project-thread-gbq5kz",
+          "at": "2026-12-10T23:21:26Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/263e5c06dd7178054454d275b9be2d99e774a9fc"
+        },
+        {
+          "sha": "c9be42b298bf99fec549347a2cd74d74cc1f241e",
+          "message": "Merge pull request #66 from munansa1003/ci/actions-cost-trim",
+          "at": "2026-12-10T23:20:27Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/c9be42b298bf99fec549347a2cd74d74cc1f241e"
+        },
+        {
+          "sha": "b604a8d59e578e9101513d22083d3006c0404239",
+          "message": "fix(dashboard): PR 65 re-review follow-ups (agy and Codex on e7b0bb9)",
+          "at": "2026-12-10T23:11:33Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/b604a8d59e578e9101513d22083d3006c0404239"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/us-value-lab/actions/runs/43654962934",
-        "at": "2026-11-14T23:47:16Z"
+        "url": "https://github.com/munansa1003/us-value-lab/actions/runs/48671565421",
+        "at": "2026-12-10T23:21:29Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-11-28T03:55:03.707Z",
-        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/Ds5nGqkqzgDKSnNVNYB2p12t6iMv"
+        "at": "2026-12-10T23:21:29.602Z",
+        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/EtwUzFzsbsUY95agTGCy4JBXsfwt"
       }
     },
     {
       "id": "weekly-reports",
       "name": "Weekly Reports",
       "status": "ok",
-      "note": "마지막 커밋 11/26",
+      "note": "마지막 커밋 어제",
       "repoUrl": "https://github.com/munansa1003/weekly-reports",
       "commits": [
         {
-          "sha": "01007d7c8caf877d651b0d15f3a610309c204529",
-          "message": "docs: 주간 개발 리포트 2026-11-26",
-          "at": "2026-11-25T23:14:16Z",
-          "url": "https://github.com/munansa1003/weekly-reports/commit/01007d7c8caf877d651b0d15f3a610309c204529"
+          "sha": "4c2526cb0b72c146e22457ddfa7bc0505bcb3ee0",
+          "message": "docs: 주간 개발 리포트 2026-12-10",
+          "at": "2026-12-09T23:16:36Z",
+          "url": "https://github.com/munansa1003/weekly-reports/commit/4c2526cb0b72c146e22457ddfa7bc0505bcb3ee0"
         }
       ],
       "ci": {
@@ -135,25 +189,25 @@
       "id": "daniel-tracker",
       "name": "Body Plan",
       "status": "ok",
-      "note": "마지막 커밋 11/22 · CI 초록 · 배포 정상 17:33",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 17:09",
       "repoUrl": "https://github.com/munansa1003/daniel-tracker",
       "commits": [
         {
-          "sha": "2046183e1d33713390b9e50b01fd9b7ce461492d",
-          "message": "Merge pull request #109 from munansa1003/claude/ai-api-auth",
-          "at": "2026-11-22T08:33:04Z",
-          "url": "https://github.com/munansa1003/daniel-tracker/commit/2046183e1d33713390b9e50b01fd9b7ce461492d"
+          "sha": "0a3b8c2615191fc8db2658b70108fdc9fbb61cc7",
+          "message": "Merge pull request #128 from munansa1003/claude/protected-paths-watch",
+          "at": "2026-12-10T08:09:18Z",
+          "url": "https://github.com/munansa1003/daniel-tracker/commit/0a3b8c2615191fc8db2658b70108fdc9fbb61cc7"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/daniel-tracker/actions/runs/45003340271",
-        "at": "2026-11-22T08:33:07Z"
+        "url": "https://github.com/munansa1003/daniel-tracker/actions/runs/48501952375",
+        "at": "2026-12-10T08:09:21Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-11-22T08:33:08.099Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/EZc2fDBRHYDRTDpQb1AYqtsrBZP5"
+        "at": "2026-12-10T08:09:21.539Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/Ebe6wgeh4zPNG2hi91k51YNuMbJR"
       }
     },
     {
@@ -201,39 +255,63 @@
       "id": "jjj-family-acb",
       "name": "JJJ ACB",
       "status": "ok",
-      "note": "마지막 커밋 11/15 · CI 초록 · 배포 정상 18:46",
+      "note": "오늘 3커밋 · CI 초록 · 배포 정상 08:14",
       "repoUrl": "https://github.com/munansa1003/jjj-family-ACB",
       "commits": [
         {
-          "sha": "8855cb111da1fb569ce395f009ae90cd04d359ec",
-          "message": "chore(data): 2026-09·10 마감 정본화 + 2026-11 반영(11-01~11-14) · 스냅샷 11-15",
-          "at": "2026-11-15T09:24:59Z",
-          "url": "https://github.com/munansa1003/jjj-family-ACB/commit/8855cb111da1fb569ce395f009ae90cd04d359ec"
+          "sha": "e449e1f46753c35d37d0c4254f27b8a6f6538f16",
+          "message": "Merge pull request #5 from munansa1003/ci/actions-cost-trim",
+          "at": "2026-12-10T23:14:55Z",
+          "url": "https://github.com/munansa1003/jjj-family-ACB/commit/e449e1f46753c35d37d0c4254f27b8a6f6538f16"
+        },
+        {
+          "sha": "f9f735b2151bea6d35188ec9f43b0748bfa52f19",
+          "message": "ci: PR 이벤트에서 gitleaks 가 돌도록 최소 권한 명시",
+          "at": "2026-12-10T22:12:55Z",
+          "url": "https://github.com/munansa1003/jjj-family-ACB/commit/f9f735b2151bea6d35188ec9f43b0748bfa52f19"
+        },
+        {
+          "sha": "973f32e18eeb56883f1902e7d0a62d2577bb31b8",
+          "message": "ci: audit-advisory 작업을 check 작업의 마지막 단계로 (Actions 분 줄이기)",
+          "at": "2026-12-10T22:07:01Z",
+          "url": "https://github.com/munansa1003/jjj-family-ACB/commit/973f32e18eeb56883f1902e7d0a62d2577bb31b8"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/jjj-family-ACB/actions/runs/43700849417",
-        "at": "2026-11-15T09:46:28Z"
+        "url": "https://github.com/munansa1003/jjj-family-ACB/actions/runs/48670496513",
+        "at": "2026-12-10T23:14:58Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-11-15T09:46:29.000Z",
-        "url": "https://vercel.com/munansa-2761s-projects/jjj-family-acb/3xxoBeqUhhrfpLbmQvCxjaMVRX1Z"
+        "at": "2026-12-10T23:14:59.101Z",
+        "url": "https://vercel.com/munansa-2761s-projects/jjj-family-acb/G9Z7wDov2Jij1Y7XAyeQ2n6x13Tu"
       }
     },
     {
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 1커밋 · 배포 정상 00:40",
+      "note": "오늘 3커밋 · 배포 정상 06:11",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "bb9cf00667a15c6286db210d12718186b20151f8",
-          "message": "chore(news): 2026-12-03 다이제스트 자동 생성",
-          "at": "2026-12-02T15:40:09Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/bb9cf00667a15c6286db210d12718186b20151f8"
+          "sha": "a7b64a3856fd882300992500c2b339b127f0d19e",
+          "message": "chore(news): 2026-12-11 확정판 자동 생성",
+          "at": "2026-12-10T21:11:33Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/a7b64a3856fd882300992500c2b339b127f0d19e"
+        },
+        {
+          "sha": "c7b704504e8385a9b28fdfe98df2beb794b0df64",
+          "message": "chore(news): 2026-12-11 다이제스트 자동 생성",
+          "at": "2026-12-10T20:25:19Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/c7b704504e8385a9b28fdfe98df2beb794b0df64"
+        },
+        {
+          "sha": "c018727728e027fc572340fe4da20d6b66e3efad",
+          "message": "Merge pull request #130 from munansa1003/ui-unslop-14-hankyung-paper",
+          "at": "2026-12-10T20:00:17Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/c018727728e027fc572340fe4da20d6b66e3efad"
         }
       ],
       "ci": {
@@ -241,12 +319,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-02T15:40:14.140Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/FN4MmkxSVs2Qw3JTEtx12iKW1Xpq"
+        "at": "2026-12-10T21:11:36.880Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/9NeLDLA8ttmd8Vt1nnHJxze77xmj"
       }
     }
   ],
-  "lastRunAt": "2026-12-02T17:32:19.173Z",
+  "lastRunAt": "2026-12-11T04:51:14.181Z",
   "sources": [
     {
       "source": "github",
