@@ -4,46 +4,52 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "오늘 17커밋 · CI 초록 · 배포 정상 13:37",
+      "note": "오늘 26커밋 · CI 초록 · 배포 정상 20:38",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "3129608fff79d9aae25ec5c83f78a3cc8d312d09",
-          "message": "Merge pull request #252 from munansa1003/claude/project-thread-9r5lop",
-          "at": "2026-12-11T04:37:25Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/3129608fff79d9aae25ec5c83f78a3cc8d312d09"
+          "sha": "ff473452034d8021263985dfb03bf35606021c98",
+          "message": "Merge pull request #254 from munansa1003/claude/project-thread-9r5lop",
+          "at": "2026-12-11T11:38:24Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/ff473452034d8021263985dfb03bf35606021c98"
         },
         {
-          "sha": "3e7d55143520a55963f2a16f7644cca052538d84",
-          "message": "fix(tax-ledger): PR #252 감사 반영 — F1 값 빠짐 · 큰 PDF 일부 실패 · F2 로그 가림 · F3 감사 op · F5 회차 닫기 · F6 잠금 실패 · F7 회차 칸 · F9 시험 보강",
-          "at": "2026-12-11T02:43:43Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/3e7d55143520a55963f2a16f7644cca052538d84"
+          "sha": "6b716df2440d583c61798d84e872ee738f762ef4",
+          "message": "fix(tax-ledger): PR-3a 재감사 반영 — R1 꼬리 파일 잘린 날 · R2 짝 칸 · R3 · R4 글자 자르기",
+          "at": "2026-12-11T11:29:37Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/6b716df2440d583c61798d84e872ee738f762ef4"
         },
         {
-          "sha": "21bd46738fe3425c251c1c636579eac4269896c1",
-          "message": "feat(tax-ledger): 원장 PR-2 수집기 연결 — PC 전용 수집기 라우트 · 동기화 스크립트 · R1/R2 · API 14",
-          "at": "2026-12-11T00:40:28Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/21bd46738fe3425c251c1c636579eac4269896c1"
+          "sha": "772825bab8100fc09ebcbeb27b5ce1ccb4c41855",
+          "message": "fix(tax-ledger): PR-3a 감사 반영 — F1 무한 루프 · F2 잘린 날 · F3 두 번째 반영 흔들림 외",
+          "at": "2026-12-11T10:53:34Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/772825bab8100fc09ebcbeb27b5ce1ccb4c41855"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/48714627566",
-        "at": "2026-12-11T04:37:29Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/48774950066",
+        "at": "2026-12-11T11:38:27Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-11T04:37:28.677Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/4vFxh3pDzDrdQ2pFZ9ypLF9x3TLK"
+        "at": "2026-12-11T11:38:27.380Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/949ENZMjbeSk5DumMY8vm4Fecv5H"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "오늘 7커밋 · CI 초록",
+      "note": "오늘 8커밋 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
+        {
+          "sha": "b111df7866260a8e616c1687b468d13aa8ce236e",
+          "message": "fix(mail): Outlook 주소 채우기 — 부서 이름표를 /bootstrap 에서 · 부서 미확인 · 부서 쌍 인정(-SameDept)",
+          "at": "2026-12-11T10:07:15Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/b111df7866260a8e616c1687b468d13aa8ce236e"
+        },
         {
           "sha": "221d77aee8e1df1c3ffa31efe739fc0e8af8fd59",
           "message": "docs: 12-10 배포 기록",
@@ -55,18 +61,12 @@
           "message": "Merge pull request #2 from munansa1003/ci/gitleaks-ignore",
           "at": "2026-12-11T02:40:00Z",
           "url": "https://github.com/munansa1003/piston-issues/commit/5a4c754e41fb20178375ecf9c187df308afa9eb7"
-        },
-        {
-          "sha": "611827aa07d19cb88963d74d7319f45f064e5965",
-          "message": "ci: 첫 수동 실행(#313)이 잡은 빨강 둘 고침 — CRLF 에 약한 배선 시험 · 전체 이력 스캔의 오탐",
-          "at": "2026-12-11T00:42:59Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/611827aa07d19cb88963d74d7319f45f064e5965"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/48715767953",
-        "at": "2026-12-11T04:46:44Z"
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/48760626000",
+        "at": "2026-12-11T10:07:27Z"
       }
     },
     {
@@ -292,9 +292,15 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 3커밋 · 배포 정상 06:11",
+      "note": "오늘 4커밋 · 배포 정상 16:23",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
+        {
+          "sha": "bacb36879a6fabf772bb39d66caef53728fa2972",
+          "message": "chore(news): 2026-12-11 석간 자동 생성",
+          "at": "2026-12-11T07:23:50Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/bacb36879a6fabf772bb39d66caef53728fa2972"
+        },
         {
           "sha": "a7b64a3856fd882300992500c2b339b127f0d19e",
           "message": "chore(news): 2026-12-11 확정판 자동 생성",
@@ -306,12 +312,6 @@
           "message": "chore(news): 2026-12-11 다이제스트 자동 생성",
           "at": "2026-12-10T20:25:19Z",
           "url": "https://github.com/munansa1003/Daniel-daily-news/commit/c7b704504e8385a9b28fdfe98df2beb794b0df64"
-        },
-        {
-          "sha": "c018727728e027fc572340fe4da20d6b66e3efad",
-          "message": "Merge pull request #130 from munansa1003/ui-unslop-14-hankyung-paper",
-          "at": "2026-12-10T20:00:17Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/c018727728e027fc572340fe4da20d6b66e3efad"
         }
       ],
       "ci": {
@@ -319,12 +319,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-10T21:11:36.880Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/9NeLDLA8ttmd8Vt1nnHJxze77xmj"
+        "at": "2026-12-11T07:23:53.371Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/2nW6DsTfc3yvt6SMfdxxju2ym8yC"
       }
     }
   ],
-  "lastRunAt": "2026-12-11T04:51:14.181Z",
+  "lastRunAt": "2026-12-11T12:06:15.764Z",
   "sources": [
     {
       "source": "github",
