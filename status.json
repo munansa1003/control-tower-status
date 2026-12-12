@@ -4,7 +4,7 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 20:38",
+      "note": "마지막 커밋 12/11 · CI 초록 · 배포 정상 20:38",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
@@ -29,7 +29,7 @@
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "오늘 1커밋 · CI 초록",
+      "note": "마지막 커밋 어제 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
@@ -49,7 +49,7 @@
       "id": "control-tower",
       "name": "Control Tower",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 13:36",
+      "note": "마지막 커밋 12/11 · CI 초록 · 배포 정상 13:36",
       "repoUrl": "https://github.com/munansa1003/control-tower",
       "commits": [
         {
@@ -74,7 +74,7 @@
       "id": "estate-ledger",
       "name": "Estate Ledger",
       "status": "ok",
-      "note": "마지막 커밋 어제",
+      "note": "마지막 커밋 12/11",
       "repoUrl": "https://github.com/munansa1003/estate-ledger",
       "commits": [
         {
@@ -92,14 +92,14 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 08:21",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 20:51",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
-          "sha": "263e5c06dd7178054454d275b9be2d99e774a9fc",
-          "message": "Merge pull request #65 from munansa1003/claude/project-thread-gbq5kz",
-          "at": "2026-12-10T23:21:26Z",
-          "url": "https://github.com/munansa1003/us-value-lab/commit/263e5c06dd7178054454d275b9be2d99e774a9fc"
+          "sha": "d1694c79667eb8a545c952ca0a1d70c642025fd7",
+          "message": "chore(screen): weekly refresh 2026-12-12T11:51:35Z",
+          "at": "2026-12-12T11:51:35Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/d1694c79667eb8a545c952ca0a1d70c642025fd7"
         }
       ],
       "ci": {
@@ -109,8 +109,8 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-10T23:21:29.602Z",
-        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/EtwUzFzsbsUY95agTGCy4JBXsfwt"
+        "at": "2026-12-12T11:51:38.358Z",
+        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/67vyoUALz7yPpmkDX7ZcbEjAStKh"
       }
     },
     {
@@ -201,7 +201,7 @@
       "id": "jjj-family-acb",
       "name": "JJJ ACB",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 08:14",
+      "note": "마지막 커밋 12/11 · CI 초록 · 배포 정상 08:14",
       "repoUrl": "https://github.com/munansa1003/jjj-family-ACB",
       "commits": [
         {
@@ -226,20 +226,14 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 2커밋 · 배포 정상 06:11",
+      "note": "오늘 1커밋 · 배포 정상 03:47",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "84427e83f1cafd35d043b064b017553cb23030cb",
-          "message": "chore(news): 2026-12-12 확정판 자동 생성",
-          "at": "2026-12-11T21:11:30Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/84427e83f1cafd35d043b064b017553cb23030cb"
-        },
-        {
-          "sha": "5a398fc0fb19e08702881fdcbf890dc760529b3a",
-          "message": "chore(news): 2026-12-12 다이제스트 자동 생성",
-          "at": "2026-12-11T18:48:23Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/5a398fc0fb19e08702881fdcbf890dc760529b3a"
+          "sha": "05eb6e6c57c4347c099940a4e8f015392076ab87",
+          "message": "chore(news): 2026-12-13 다이제스트 자동 생성",
+          "at": "2026-12-12T18:47:06Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/05eb6e6c57c4347c099940a4e8f015392076ab87"
         }
       ],
       "ci": {
@@ -247,12 +241,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-11T21:11:34.471Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/6543FSdrgkGJwesgvhu1EJJK4pBC"
+        "at": "2026-12-12T18:47:08.926Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/4LRLTL9t173k3FABp5YGsVPdA9oK"
       }
     }
   ],
-  "lastRunAt": "2026-12-12T05:56:46.127Z",
+  "lastRunAt": "2026-12-12T22:24:28.873Z",
   "sources": [
     {
       "source": "github",
