@@ -61,37 +61,37 @@
       "id": "control-tower",
       "name": "Control Tower",
       "status": "ok",
-      "note": "오늘 6커밋 · CI 초록 · 배포 정상 19:03",
+      "note": "오늘 10커밋 · CI 초록 · 배포 정상 19:29",
       "repoUrl": "https://github.com/munansa1003/control-tower",
       "commits": [
         {
-          "sha": "f31c36a6e9024ff26a6f5257dce4fe14ef0a5c32",
-          "message": "Merge pull request #20 from munansa1003/feat/m9-add-op",
-          "at": "2026-12-14T10:03:44Z",
-          "url": "https://github.com/munansa1003/control-tower/commit/f31c36a6e9024ff26a6f5257dce4fe14ef0a5c32"
+          "sha": "9ff5169b0dc8dbc191d31be798fff90ec90c28f0",
+          "message": "Merge pull request #22 from munansa1003/feat/m9-add-cloud",
+          "at": "2026-12-14T10:29:03Z",
+          "url": "https://github.com/munansa1003/control-tower/commit/9ff5169b0dc8dbc191d31be798fff90ec90c28f0"
         },
         {
-          "sha": "83636013c021f43a2c573cae5fec5f2d7450739e",
-          "message": "feat(contract): 관제 대상 추가 op 'add' (M9 PR 2)",
-          "at": "2026-12-14T10:00:14Z",
-          "url": "https://github.com/munansa1003/control-tower/commit/83636013c021f43a2c573cae5fec5f2d7450739e"
+          "sha": "94cae091c1de65055a75cd4e8b1e4e972499c4db",
+          "message": "Merge pull request #21 from munansa1003/feat/m9-add-ui",
+          "at": "2026-12-14T10:28:06Z",
+          "url": "https://github.com/munansa1003/control-tower/commit/94cae091c1de65055a75cd4e8b1e4e972499c4db"
         },
         {
-          "sha": "34864903f277a285953f30bce428bb7bb888e087",
-          "message": "Merge pull request #19 from munansa1003/feat/m9-candidates",
-          "at": "2026-12-14T09:57:33Z",
-          "url": "https://github.com/munansa1003/control-tower/commit/34864903f277a285953f30bce428bb7bb888e087"
+          "sha": "924c40281efc2fcb2d0134a6111b5c94d1ee442d",
+          "message": "feat(dashboard): 폰·회사 PC 화면에서 레포 추가 (M9 PR 4)",
+          "at": "2026-12-14T10:12:18Z",
+          "url": "https://github.com/munansa1003/control-tower/commit/924c40281efc2fcb2d0134a6111b5c94d1ee442d"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/control-tower/actions/runs/49260865015",
-        "at": "2026-12-14T10:03:48Z"
+        "url": "https://github.com/munansa1003/control-tower/actions/runs/49265386752",
+        "at": "2026-12-14T10:29:07Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-14T10:03:49.527Z",
-        "url": "https://vercel.com/munansa-2761s-projects/control-tower/48AGKEzhrmnBhhGKSVW5WW5P8qm5"
+        "at": "2026-12-14T10:29:07.230Z",
+        "url": "https://vercel.com/munansa-2761s-projects/control-tower/8Q3PoqUfKY3eKScvvXosjp9cnhEZ"
       }
     },
     {
@@ -294,7 +294,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-14T10:05:38.308Z",
+  "lastRunAt": "2026-12-14T10:42:40.917Z",
   "sources": [
     {
       "source": "github",
