@@ -4,32 +4,38 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 12/11 · CI 초록 · 배포 정상 20:38",
+      "note": "오늘 2커밋 · CI 초록 · 배포 정상 08:48",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "ff473452034d8021263985dfb03bf35606021c98",
-          "message": "Merge pull request #254 from munansa1003/claude/project-thread-9r5lop",
-          "at": "2026-12-11T11:38:24Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/ff473452034d8021263985dfb03bf35606021c98"
+          "sha": "f578e8e31acb18df11f21bef4aae61f49d0098bd",
+          "message": "Merge pull request #255 from munansa1003/claude/project-thread-qmya8q",
+          "at": "2026-12-13T23:48:29Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/f578e8e31acb18df11f21bef4aae61f49d0098bd"
+        },
+        {
+          "sha": "f3f5c8703ff8ddb0e22f7a65b8c1fc3653f22ac0",
+          "message": "docs: 세금계산서 원장 PR-3a 병합 · 서버 배포 기록",
+          "at": "2026-12-13T23:18:00Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/f3f5c8703ff8ddb0e22f7a65b8c1fc3653f22ac0"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/48774950066",
-        "at": "2026-12-11T11:38:27Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/49180959864",
+        "at": "2026-12-13T23:48:32Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-11T11:38:27.380Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/949ENZMjbeSk5DumMY8vm4Fecv5H"
+        "at": "2026-12-13T23:48:32.324Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/7x8GRPDA4t3nwGVbnzxVCPAXS1wf"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록",
+      "note": "마지막 커밋 12/12 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
@@ -92,7 +98,7 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 20:51",
+      "note": "마지막 커밋 12/12 · CI 초록 · 배포 정상 20:51",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
@@ -226,14 +232,26 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 1커밋 · 배포 정상 03:47",
+      "note": "오늘 3커밋 · 배포 정상 08:39",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "05eb6e6c57c4347c099940a4e8f015392076ab87",
-          "message": "chore(news): 2026-12-13 다이제스트 자동 생성",
-          "at": "2026-12-12T18:47:06Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/05eb6e6c57c4347c099940a4e8f015392076ab87"
+          "sha": "4a148bb79e27de6d2d2edfbdbf4e03231851f869",
+          "message": "chore(news): 2026-12-14 다이제스트 자동 생성",
+          "at": "2026-12-13T23:39:09Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/4a148bb79e27de6d2d2edfbdbf4e03231851f869"
+        },
+        {
+          "sha": "2d3cb30541cb3e64b68652be9c3882b99fdd3875",
+          "message": "chore(news): 2026-12-14 다이제스트 자동 생성",
+          "at": "2026-12-13T19:28:03Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/2d3cb30541cb3e64b68652be9c3882b99fdd3875"
+        },
+        {
+          "sha": "6cfba369e12d92418fa614801ca0c37015f48db4",
+          "message": "chore(news): 2026-12-14 다이제스트 자동 생성",
+          "at": "2026-12-13T18:47:37Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/6cfba369e12d92418fa614801ca0c37015f48db4"
         }
       ],
       "ci": {
@@ -241,12 +259,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-12T18:47:08.926Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/4LRLTL9t173k3FABp5YGsVPdA9oK"
+        "at": "2026-12-13T23:39:12.516Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/DLPadg5jCPyNkovAfdcF1NgYjm5t"
       }
     }
   ],
-  "lastRunAt": "2026-12-13T10:02:01.327Z",
+  "lastRunAt": "2026-12-14T01:59:07.704Z",
   "sources": [
     {
       "source": "github",
