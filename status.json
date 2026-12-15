@@ -4,45 +4,63 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 14:36",
+      "note": "오늘 2커밋 · CI 초록 · 배포 정상 09:09",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "160f5050a999d1df0c1056c475b07e37881377fe",
-          "message": "Merge pull request #256 from munansa1003/claude/project-thread-6cdp27",
-          "at": "2026-12-14T05:36:38Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/160f5050a999d1df0c1056c475b07e37881377fe"
+          "sha": "63a21e1af39e8b15a18f5e3b8c33c499bf69db7e",
+          "message": "Merge pull request #257 from munansa1003/claude/project-thread-e7l35i",
+          "at": "2026-12-15T00:09:37Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/63a21e1af39e8b15a18f5e3b8c33c499bf69db7e"
+        },
+        {
+          "sha": "277b8859eb49cbcd8d68a8b4e7449f1ddc4e6d39",
+          "message": "fix(ops): 감사 반영 — 넓히면 가로 스크롤(F1) · 가려진 카드 +N(F3)",
+          "at": "2026-12-14T23:44:38Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/277b8859eb49cbcd8d68a8b4e7449f1ddc4e6d39"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/49220711909",
-        "at": "2026-12-14T05:36:43Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/49426418229",
+        "at": "2026-12-15T00:09:40Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-14T05:36:43.209Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/5iSW5fLoQnkqPzEzMUFFS1ZmnQP2"
+        "at": "2026-12-15T00:09:41.300Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/46u115x957Edb7iPh4Me1bbj1oHq"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록",
+      "note": "오늘 3커밋 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
-          "sha": "86745d6c53b3f0b447e271c36842999cae705233",
-          "message": "feat(issues): 이슈 등급 A 중요 · B 일반 · C 라인 (세대 24)",
-          "at": "2026-12-14T07:19:12Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/86745d6c53b3f0b447e271c36842999cae705233"
+          "sha": "842b362600085bfcdf07372a64eb193fb5133b24",
+          "message": "docs: 12-15 11:57 배포 기록 (a1ae026 · 세대 24 그대로 · 화면 여백)",
+          "at": "2026-12-15T02:58:44Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/842b362600085bfcdf07372a64eb193fb5133b24"
+        },
+        {
+          "sha": "a1ae026eb624c24c654379057fcfdf94ee69fca3",
+          "message": "fix(issues): 등급 배지 · 안내 줄 여백 + «좁은 화면이라 접은 열» 문구 삭제",
+          "at": "2026-12-15T02:48:54Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/a1ae026eb624c24c654379057fcfdf94ee69fca3"
+        },
+        {
+          "sha": "7d9b43c7be0287d8c616528283419a85c0d2e8aa",
+          "message": "docs: 12-15 배포 기록 (86745d6 · 세대 24) + 12-11 · 12-12 사후 기록 3줄",
+          "at": "2026-12-14T23:50:05Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/7d9b43c7be0287d8c616528283419a85c0d2e8aa"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/49234206612",
-        "at": "2026-12-14T07:19:21Z"
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/49451231196",
+        "at": "2026-12-15T02:58:50Z"
       }
     },
     {
@@ -92,25 +110,37 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 18:44",
+      "note": "오늘 8커밋 · CI 초록 · 배포 정상 20:29",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
-          "sha": "29eb367bcbc94dde8492e3ab3219b68089c3bc6b",
-          "message": "Merge pull request #67 from munansa1003/claude/project-thread-3srcql",
-          "at": "2026-12-14T09:44:19Z",
-          "url": "https://github.com/munansa1003/us-value-lab/commit/29eb367bcbc94dde8492e3ab3219b68089c3bc6b"
+          "sha": "1f46a357a0281d5ae639a28deeb0c50048010e5c",
+          "message": "Merge pull request #69 from munansa1003/claude/project-thread-fo1tha",
+          "at": "2026-12-15T11:29:00Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/1f46a357a0281d5ae639a28deeb0c50048010e5c"
+        },
+        {
+          "sha": "fb25e298668283f962c5574568cdd9634b05c22d",
+          "message": "fix(earnings): 통화 다름을 EPS 까지 보류하고 전용 코드로 알린다 (PR 69 agy 재검수 1 2 3 5)",
+          "at": "2026-12-15T11:15:07Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/fb25e298668283f962c5574568cdd9634b05c22d"
+        },
+        {
+          "sha": "eb6e05b2c4aa892bf87bb7edabadee687b68eb04",
+          "message": "docs(design): 매출 기준 표시 반영 캡처 갱신 (밝게, 어둡게, 폭 390)",
+          "at": "2026-12-15T11:04:11Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/eb6e05b2c4aa892bf87bb7edabadee687b68eb04"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/us-value-lab/actions/runs/49257377469",
-        "at": "2026-12-14T09:44:23Z"
+        "url": "https://github.com/munansa1003/us-value-lab/actions/runs/49529669265",
+        "at": "2026-12-15T11:29:04Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-14T09:44:22.931Z",
-        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/GPjaFP37bmiVetWuTyBDjQoCSrJ6"
+        "at": "2026-12-15T11:29:03.758Z",
+        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/BHW8b8MiLZ9wgFRENXhdczY2txNY"
       }
     },
     {
@@ -226,14 +256,26 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "마지막 커밋 어제 · 배포 정상 16:22",
+      "note": "오늘 3커밋 · 배포 정상 16:24",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "02a94116ea01f0f5b2f6641acb879e5e489b26a9",
-          "message": "chore(news): 2026-12-14 석간 자동 생성",
-          "at": "2026-12-14T07:22:52Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/02a94116ea01f0f5b2f6641acb879e5e489b26a9"
+          "sha": "540d6459db30388327f012354343873d926323c7",
+          "message": "chore(news): 2026-12-15 석간 자동 생성",
+          "at": "2026-12-15T07:24:05Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/540d6459db30388327f012354343873d926323c7"
+        },
+        {
+          "sha": "862139983f4d85f68d3c992f26784c2ef8266a2e",
+          "message": "chore(news): 2026-12-15 확정판 자동 생성",
+          "at": "2026-12-14T21:11:16Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/862139983f4d85f68d3c992f26784c2ef8266a2e"
+        },
+        {
+          "sha": "aa9614dfb44d82dcb6a398a37180238d91b1629f",
+          "message": "chore(news): 2026-12-15 다이제스트 자동 생성",
+          "at": "2026-12-14T18:48:04Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/aa9614dfb44d82dcb6a398a37180238d91b1629f"
         }
       ],
       "ci": {
@@ -241,12 +283,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-14T07:22:56.643Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/9xLhmZxBDhUo4pyHCybA28L79iRv"
+        "at": "2026-12-15T07:24:08.827Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/5967UCjp6j4DLNfEY8zk8GExWfim"
       }
     }
   ],
-  "lastRunAt": "2026-12-14T17:37:36.616Z",
+  "lastRunAt": "2026-12-15T14:05:47.203Z",
   "sources": [
     {
       "source": "github",
