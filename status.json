@@ -4,7 +4,7 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "오늘 31커밋 · CI 초록 · 배포 정상 15:48",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 15:48",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
@@ -12,18 +12,6 @@
           "message": "Merge pull request #265 from munansa1003/claude/project-thread-efduts",
           "at": "2026-12-16T06:48:32Z",
           "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/2c82241b614b9215a501fd51d9aad01e207dd9aa"
-        },
-        {
-          "sha": "dfd8529a5c33331767821faf7a7b3eafdd79d118",
-          "message": "fix(issues): 프로젝트 안에서 연 새 이슈는 그 프로젝트로 — 고르기 칸은 전체 보기에서만",
-          "at": "2026-12-16T06:03:46Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/dfd8529a5c33331767821faf7a7b3eafdd79d118"
-        },
-        {
-          "sha": "1b4d18c8bc671ef3c7391071b3fe1b5edf47bf69",
-          "message": "feat(issues): 개요 이슈 칸(열린 · 지연) · 지운 이슈 되살리기(PR-3)",
-          "at": "2026-12-16T04:57:36Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/1b4d18c8bc671ef3c7391071b3fe1b5edf47bf69"
         }
       ],
       "ci": {
@@ -41,7 +29,7 @@
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록",
+      "note": "마지막 커밋 12/15 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
@@ -86,7 +74,7 @@
       "id": "estate-ledger",
       "name": "Estate Ledger",
       "status": "ok",
-      "note": "오늘 21커밋",
+      "note": "마지막 커밋 어제",
       "repoUrl": "https://github.com/munansa1003/estate-ledger",
       "commits": [
         {
@@ -94,18 +82,6 @@
           "message": "Merge pull request #18 from munansa1003/claude/project-thread-792xib-briefing-sql",
           "at": "2026-12-16T00:47:32Z",
           "url": "https://github.com/munansa1003/estate-ledger/commit/d431523fecbbd86fc4eb9ff3f981f11907039b88"
-        },
-        {
-          "sha": "9b3898697a43862c45726a1ad8b047cdeae46338",
-          "message": "Merge pull request #17 from munansa1003/claude/project-thread-792xib",
-          "at": "2026-12-16T00:47:06Z",
-          "url": "https://github.com/munansa1003/estate-ledger/commit/9b3898697a43862c45726a1ad8b047cdeae46338"
-        },
-        {
-          "sha": "2388ad3cdfaeb7d7b6f36cb4d6a2661d511afac8",
-          "message": "Merge remote-tracking branch 'origin/claude/project-thread-792xib' into claude/project-thread-792xib-briefing-sql",
-          "at": "2026-12-15T23:49:06Z",
-          "url": "https://github.com/munansa1003/estate-ledger/commit/2388ad3cdfaeb7d7b6f36cb4d6a2661d511afac8"
         }
       ],
       "ci": {
@@ -116,25 +92,25 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "오늘 1커밋 · CI 초록 · 배포 정상 08:19",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 19:42",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
-          "sha": "63741e0c06dcf36da6532dbe182317e4c6714a60",
-          "message": "Merge pull request #70 from munansa1003/claude/project-thread-8ws5nx",
-          "at": "2026-12-15T23:19:56Z",
-          "url": "https://github.com/munansa1003/us-value-lab/commit/63741e0c06dcf36da6532dbe182317e4c6714a60"
+          "sha": "3e01ec69c7e24dc4fe067d71c0ec68fe14e30d64",
+          "message": "Merge pull request #71 from munansa1003/claude/project-thread-kt6590",
+          "at": "2026-12-16T10:42:32Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/3e01ec69c7e24dc4fe067d71c0ec68fe14e30d64"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/us-value-lab/actions/runs/49672643548",
-        "at": "2026-12-15T23:20:00Z"
+        "url": "https://github.com/munansa1003/us-value-lab/actions/runs/49777788856",
+        "at": "2026-12-16T10:42:36Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-15T23:19:59.768Z",
-        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/5kDPcwcnNqzfxJCeipUnSPFka41t"
+        "at": "2026-12-16T10:42:36.670Z",
+        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/D8dXgPoihXud7pSPecYGSkpq9UHQ"
       }
     },
     {
@@ -250,20 +226,14 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 2커밋 · 배포 정상 06:11",
+      "note": "마지막 커밋 어제 · 배포 정상 16:25",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "5ea1865989526470f5e4c85e56e3a3f34cadde1a",
-          "message": "chore(news): 2026-12-16 확정판 자동 생성",
-          "at": "2026-12-15T21:11:03Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/5ea1865989526470f5e4c85e56e3a3f34cadde1a"
-        },
-        {
-          "sha": "14d096f6e597140b701939ade23187b03bba3a69",
-          "message": "chore(news): 2026-12-16 다이제스트 자동 생성",
-          "at": "2026-12-15T18:48:58Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/14d096f6e597140b701939ade23187b03bba3a69"
+          "sha": "6c7ec50032f5f3b78f8817d848ff4bcb47e237a2",
+          "message": "chore(news): 2026-12-16 석간 자동 생성",
+          "at": "2026-12-16T07:25:09Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/6c7ec50032f5f3b78f8817d848ff4bcb47e237a2"
         }
       ],
       "ci": {
@@ -271,12 +241,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-15T21:11:07.538Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/CYihrmLDobnzccPhn7PnJd4dBNSm"
+        "at": "2026-12-16T07:25:12.781Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/2LQNxbdySa8hh5yRVPwfWmpejmcP"
       }
     }
   ],
-  "lastRunAt": "2026-12-16T07:00:57.599Z",
+  "lastRunAt": "2026-12-16T18:03:50.841Z",
   "sources": [
     {
       "source": "github",
