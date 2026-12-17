@@ -117,14 +117,14 @@
       "id": "weekly-reports",
       "name": "Weekly Reports",
       "status": "ok",
-      "note": "마지막 커밋 12/10",
+      "note": "오늘 1커밋",
       "repoUrl": "https://github.com/munansa1003/weekly-reports",
       "commits": [
         {
-          "sha": "4c2526cb0b72c146e22457ddfa7bc0505bcb3ee0",
-          "message": "docs: 주간 개발 리포트 2026-12-10",
-          "at": "2026-12-09T23:16:36Z",
-          "url": "https://github.com/munansa1003/weekly-reports/commit/4c2526cb0b72c146e22457ddfa7bc0505bcb3ee0"
+          "sha": "453f49894ae0bd26198bb4bbe3497a73a8d40c02",
+          "message": "docs: 주간 개발 리포트 2026-12-17",
+          "at": "2026-12-16T23:15:11Z",
+          "url": "https://github.com/munansa1003/weekly-reports/commit/453f49894ae0bd26198bb4bbe3497a73a8d40c02"
         }
       ],
       "ci": {
@@ -226,14 +226,20 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "마지막 커밋 어제 · 배포 정상 16:25",
+      "note": "오늘 2커밋 · 배포 정상 06:11",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "6c7ec50032f5f3b78f8817d848ff4bcb47e237a2",
-          "message": "chore(news): 2026-12-16 석간 자동 생성",
-          "at": "2026-12-16T07:25:09Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/6c7ec50032f5f3b78f8817d848ff4bcb47e237a2"
+          "sha": "61d6226deddc4abdd07dc416b9993cb9014c2a6f",
+          "message": "chore(news): 2026-12-17 확정판 자동 생성",
+          "at": "2026-12-16T21:11:00Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/61d6226deddc4abdd07dc416b9993cb9014c2a6f"
+        },
+        {
+          "sha": "d5c9e8cce1cba6781f23e386a16ed3bb0905ea60",
+          "message": "chore(news): 2026-12-17 다이제스트 자동 생성",
+          "at": "2026-12-16T18:50:01Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/d5c9e8cce1cba6781f23e386a16ed3bb0905ea60"
         }
       ],
       "ci": {
@@ -241,12 +247,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-16T07:25:12.781Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/2LQNxbdySa8hh5yRVPwfWmpejmcP"
+        "at": "2026-12-16T21:11:04.209Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/CojdimYbCK78Gyax9ntUt6MxdL69"
       }
     }
   ],
-  "lastRunAt": "2026-12-16T18:03:50.841Z",
+  "lastRunAt": "2026-12-17T00:16:49.215Z",
   "sources": [
     {
       "source": "github",
