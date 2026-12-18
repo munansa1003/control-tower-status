@@ -4,57 +4,69 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "오늘 2커밋 · CI 초록 · 배포 정상 11:10",
+      "note": "오늘 6커밋 · CI 초록 · 배포 정상 14:03",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "a7a0f8dc9ac7456e784acf57e2ac00d89c71457a",
-          "message": "Merge pull request #268 from munansa1003/claude/project-thread-jzx47y",
-          "at": "2026-12-18T02:10:17Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/a7a0f8dc9ac7456e784acf57e2ac00d89c71457a"
+          "sha": "b727aaabfbef1be4d8a855c1e93b100171036baa",
+          "message": "Merge pull request #269 from munansa1003/claude/project-thread-5c7bgw",
+          "at": "2026-12-18T05:03:07Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/b727aaabfbef1be4d8a855c1e93b100171036baa"
         },
         {
-          "sha": "7a991612f2bd4a5dde6b88946ec61b7ef6d15fa0",
-          "message": "merge: main 받기(PR 267 뒤 checklist · context-notes 충돌 풀기)",
-          "at": "2026-12-18T00:18:17Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/7a991612f2bd4a5dde6b88946ec61b7ef6d15fa0"
+          "sha": "83b25b4daa3ceb2aec476fe36e154fbabffc0131",
+          "message": "BOM-③ 감사 고침 — A1 편집 창 저장 · A2 이름 출처 + P2 일부",
+          "at": "2026-12-18T04:51:10Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/83b25b4daa3ceb2aec476fe36e154fbabffc0131"
+        },
+        {
+          "sha": "e5be42017da9a22f6d00d63332720ace68915ed2",
+          "message": "BOM-③ 실측 결과 기록 — 도번 겹침 0, 설계 그대로",
+          "at": "2026-12-18T04:23:48Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/e5be42017da9a22f6d00d63332720ace68915ed2"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/50207193482",
-        "at": "2026-12-18T02:10:21Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/50229216557",
+        "at": "2026-12-18T05:03:10Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-18T02:10:21.458Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/C13czrbHPgb673wRyRkZHv9bPko4"
+        "at": "2026-12-18T05:03:10.538Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/8vQvkMZ2psj4vuGPpzcoDCenP9wJ"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "오늘 2커밋 · CI 초록",
+      "note": "오늘 6커밋 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
-          "sha": "91974da528ab73a1631abf0d25ca29181a7b6034",
-          "message": "docs: 12-18 09:29 배포 기록 (16e1d93 · 세대 24 → 25 · PO 관리 개발 전용)",
-          "at": "2026-12-18T00:34:50Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/91974da528ab73a1631abf0d25ca29181a7b6034"
+          "sha": "130d5876b1d1a682309cd5d725fc708f64d555c3",
+          "message": "docs: 12-18 배포 기록 — 13:33 14f8ebd · 13:44 운영 이관 145건 · 14:23 026de70 PO 개통(세대 25 → 26) + 알림 2일 전",
+          "at": "2026-12-18T05:28:19Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/130d5876b1d1a682309cd5d725fc708f64d555c3"
         },
         {
-          "sha": "16e1d932d8e3ddbd505b16ed79019116b5b7c68d",
-          "message": "feat(po): PO 관리 4단계 — 세대 25 · 개발 전용 화면 · 이관 도구 · 대기 메일(기본 꺼짐)",
-          "at": "2026-12-18T00:18:00Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/16e1d932d8e3ddbd505b16ed79019116b5b7c68d"
+          "sha": "026de707143a214b2a8bd411383f6d4c778a2a88",
+          "message": "feat(schedule-alert): 주문서 알림 4일 전 → 2일 전",
+          "at": "2026-12-18T05:13:04Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/026de707143a214b2a8bd411383f6d4c778a2a88"
+        },
+        {
+          "sha": "0a1112c8c590b22f53ad55e7fbf224dd2a872630",
+          "message": "feat(po): PO 관리 개통 — THEMES_LIVE 에 po · 화면 · 금액 부여 칸 운영 켜기 · 세대 25 → 26",
+          "at": "2026-12-18T05:05:43Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/0a1112c8c590b22f53ad55e7fbf224dd2a872630"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/50193617499",
-        "at": "2026-12-18T00:34:55Z"
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/50232483826",
+        "at": "2026-12-18T05:28:24Z"
       }
     },
     {
@@ -202,14 +214,14 @@
       "id": "jaegyeong-study",
       "name": "Jaegyeong Study",
       "status": "ok",
-      "note": "마지막 커밋 6/30 · 배포 정상 15:10",
+      "note": "오늘 1커밋 · 배포 정상 14:17",
       "repoUrl": "https://github.com/munansa1003/jaegyeong-study",
       "commits": [
         {
-          "sha": "c7ee0f31fc9f12e94e1ec5054e03352f6e5e4855",
-          "message": "v30 후속 버그수정 + due큐 사용성 튜닝 (하루 묶음)",
-          "at": "2026-06-30T06:10:42Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/c7ee0f31fc9f12e94e1ec5054e03352f6e5e4855"
+          "sha": "bed03049d2511909cae9efd45a68dc1618d0d37f",
+          "message": "모의고사 결과 문구를 과목별 70점 합격 기준으로 바로잡음",
+          "at": "2026-12-18T05:17:10Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/bed03049d2511909cae9efd45a68dc1618d0d37f"
         }
       ],
       "ci": {
@@ -217,8 +229,8 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-06-30T06:10:47.004Z",
-        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/3tZcaKcGGnuF8E7Dvrz82hGnrAyE"
+        "at": "2026-12-18T05:17:14.484Z",
+        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/8FtKztD7T4MkB3mTiKxCvRYfSi38"
       }
     },
     {
@@ -250,9 +262,15 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 2커밋 · 배포 정상 06:11",
+      "note": "오늘 3커밋 · 배포 정상 16:24",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
+        {
+          "sha": "1280bd700c62cbd3cfef04adb52c1fcc984bd3e0",
+          "message": "chore(news): 2026-12-18 석간 자동 생성",
+          "at": "2026-12-18T07:24:34Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/1280bd700c62cbd3cfef04adb52c1fcc984bd3e0"
+        },
         {
           "sha": "b4e7c23fbbb50c8a2528e0bf3ae4bcc5976627de",
           "message": "chore(news): 2026-12-18 확정판 자동 생성",
@@ -271,12 +289,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-17T21:11:36.628Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/AFXFMvC3KnNQemoSpopsWFPvZdCN"
+        "at": "2026-12-18T07:24:38.636Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/E2BNLYdySA9UhXyTv51btKB94Qy6"
       }
     }
   ],
-  "lastRunAt": "2026-12-18T02:27:53.216Z",
+  "lastRunAt": "2026-12-18T09:48:04.301Z",
   "sources": [
     {
       "source": "github",
