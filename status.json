@@ -4,7 +4,7 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "오늘 6커밋 · CI 초록 · 배포 정상 14:03",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 14:03",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
@@ -12,18 +12,6 @@
           "message": "Merge pull request #269 from munansa1003/claude/project-thread-5c7bgw",
           "at": "2026-12-18T05:03:07Z",
           "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/b727aaabfbef1be4d8a855c1e93b100171036baa"
-        },
-        {
-          "sha": "83b25b4daa3ceb2aec476fe36e154fbabffc0131",
-          "message": "BOM-③ 감사 고침 — A1 편집 창 저장 · A2 이름 출처 + P2 일부",
-          "at": "2026-12-18T04:51:10Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/83b25b4daa3ceb2aec476fe36e154fbabffc0131"
-        },
-        {
-          "sha": "e5be42017da9a22f6d00d63332720ace68915ed2",
-          "message": "BOM-③ 실측 결과 기록 — 도번 겹침 0, 설계 그대로",
-          "at": "2026-12-18T04:23:48Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/e5be42017da9a22f6d00d63332720ace68915ed2"
         }
       ],
       "ci": {
@@ -41,7 +29,7 @@
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "오늘 6커밋 · CI 초록",
+      "note": "마지막 커밋 어제 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
@@ -49,18 +37,6 @@
           "message": "docs: 12-18 배포 기록 — 13:33 14f8ebd · 13:44 운영 이관 145건 · 14:23 026de70 PO 개통(세대 25 → 26) + 알림 2일 전",
           "at": "2026-12-18T05:28:19Z",
           "url": "https://github.com/munansa1003/piston-issues/commit/130d5876b1d1a682309cd5d725fc708f64d555c3"
-        },
-        {
-          "sha": "026de707143a214b2a8bd411383f6d4c778a2a88",
-          "message": "feat(schedule-alert): 주문서 알림 4일 전 → 2일 전",
-          "at": "2026-12-18T05:13:04Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/026de707143a214b2a8bd411383f6d4c778a2a88"
-        },
-        {
-          "sha": "0a1112c8c590b22f53ad55e7fbf224dd2a872630",
-          "message": "feat(po): PO 관리 개통 — THEMES_LIVE 에 po · 화면 · 금액 부여 칸 운영 켜기 · 세대 25 → 26",
-          "at": "2026-12-18T05:05:43Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/0a1112c8c590b22f53ad55e7fbf224dd2a872630"
         }
       ],
       "ci": {
@@ -98,7 +74,7 @@
       "id": "estate-ledger",
       "name": "Estate Ledger",
       "status": "ok",
-      "note": "오늘 2커밋",
+      "note": "마지막 커밋 어제",
       "repoUrl": "https://github.com/munansa1003/estate-ledger",
       "commits": [
         {
@@ -106,12 +82,6 @@
           "message": "Merge pull request #25 from munansa1003/claude/project-thread-muaqn3-readonly-db",
           "at": "2026-12-17T23:36:34Z",
           "url": "https://github.com/munansa1003/estate-ledger/commit/d875012d381d55a0fcdb64b2ca9cf10905845990"
-        },
-        {
-          "sha": "5cdf25f98ac4928559b93b7f85eb161c5f2b01a3",
-          "message": "Merge pull request #24 from munansa1003/claude/project-thread-muaqn3-golden-v03",
-          "at": "2026-12-17T23:36:18Z",
-          "url": "https://github.com/munansa1003/estate-ledger/commit/5cdf25f98ac4928559b93b7f85eb161c5f2b01a3"
         }
       ],
       "ci": {
@@ -122,7 +92,7 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "오늘 2커밋 · CI 초록 · 배포 정상 09:57",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 09:57",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
@@ -130,12 +100,6 @@
           "message": "chore(earnings): morning run 2026-12-18T00:56:13Z",
           "at": "2026-12-18T00:56:13Z",
           "url": "https://github.com/munansa1003/us-value-lab/commit/9c0b8afaf38545bb7592f41b87b84633df71d3c9"
-        },
-        {
-          "sha": "6895f31107c77d816c0ae1f292a413d29331da51",
-          "message": "chore(earnings): evening run 2026-12-17T18:13:40Z",
-          "at": "2026-12-17T18:13:40Z",
-          "url": "https://github.com/munansa1003/us-value-lab/commit/6895f31107c77d816c0ae1f292a413d29331da51"
         }
       ],
       "ci": {
@@ -153,7 +117,7 @@
       "id": "weekly-reports",
       "name": "Weekly Reports",
       "status": "ok",
-      "note": "마지막 커밋 어제",
+      "note": "마지막 커밋 12/17",
       "repoUrl": "https://github.com/munansa1003/weekly-reports",
       "commits": [
         {
@@ -214,14 +178,26 @@
       "id": "jaegyeong-study",
       "name": "Jaegyeong Study",
       "status": "ok",
-      "note": "오늘 1커밋 · 배포 정상 14:17",
+      "note": "오늘 6커밋 · 배포 정상 00:41",
       "repoUrl": "https://github.com/munansa1003/jaegyeong-study",
       "commits": [
         {
-          "sha": "bed03049d2511909cae9efd45a68dc1618d0d37f",
-          "message": "모의고사 결과 문구를 과목별 70점 합격 기준으로 바로잡음",
-          "at": "2026-12-18T05:17:10Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/bed03049d2511909cae9efd45a68dc1618d0d37f"
+          "sha": "a956b8e2657d2ee39cd44852406bf60d4296bd43",
+          "message": "재무회계 한국어 표현을 다듬고 캐시 버전을 올림",
+          "at": "2026-12-18T15:41:45Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/a956b8e2657d2ee39cd44852406bf60d4296bd43"
+        },
+        {
+          "sha": "c538e2cab34787f6ff50d92c5ccb5dd1f224b9fb",
+          "message": "재무회계 AI 문항 중 기출과 거의 같은 49개를 같은 ID로 새로 출제",
+          "at": "2026-12-18T15:41:45Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/c538e2cab34787f6ff50d92c5ccb5dd1f224b9fb"
+        },
+        {
+          "sha": "fad41008359ec640da0081e2c5295fe39d948012",
+          "message": "재무회계 개념 요약에 교재 대비 빠진 개념 보강",
+          "at": "2026-12-18T15:41:45Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/fad41008359ec640da0081e2c5295fe39d948012"
         }
       ],
       "ci": {
@@ -229,8 +205,8 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-18T05:17:14.484Z",
-        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/8FtKztD7T4MkB3mTiKxCvRYfSi38"
+        "at": "2026-12-18T15:41:49.884Z",
+        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/BaWo91rYqrxK5eCwDkBkDjCxxJrg"
       }
     },
     {
@@ -262,7 +238,7 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 3커밋 · 배포 정상 16:24",
+      "note": "마지막 커밋 어제 · 배포 정상 16:24",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
@@ -270,18 +246,6 @@
           "message": "chore(news): 2026-12-18 석간 자동 생성",
           "at": "2026-12-18T07:24:34Z",
           "url": "https://github.com/munansa1003/Daniel-daily-news/commit/1280bd700c62cbd3cfef04adb52c1fcc984bd3e0"
-        },
-        {
-          "sha": "b4e7c23fbbb50c8a2528e0bf3ae4bcc5976627de",
-          "message": "chore(news): 2026-12-18 확정판 자동 생성",
-          "at": "2026-12-17T21:11:32Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/b4e7c23fbbb50c8a2528e0bf3ae4bcc5976627de"
-        },
-        {
-          "sha": "ece2128c67d16cb0404139e39de556949d506196",
-          "message": "chore(news): 2026-12-18 다이제스트 자동 생성",
-          "at": "2026-12-17T18:48:46Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/ece2128c67d16cb0404139e39de556949d506196"
         }
       ],
       "ci": {
@@ -294,7 +258,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-18T09:48:04.301Z",
+  "lastRunAt": "2026-12-18T16:20:48.957Z",
   "sources": [
     {
       "source": "github",
