@@ -4,45 +4,57 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 15:48",
+      "note": "오늘 2커밋 · CI 초록 · 배포 정상 11:10",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "a59e6d52466a358194540d5afa9786d275b9d890",
-          "message": "Merge pull request #267 from munansa1003/claude/bom-read-pl7g4j",
-          "at": "2026-12-17T06:48:28Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/a59e6d52466a358194540d5afa9786d275b9d890"
+          "sha": "a7a0f8dc9ac7456e784acf57e2ac00d89c71457a",
+          "message": "Merge pull request #268 from munansa1003/claude/project-thread-jzx47y",
+          "at": "2026-12-18T02:10:17Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/a7a0f8dc9ac7456e784acf57e2ac00d89c71457a"
+        },
+        {
+          "sha": "7a991612f2bd4a5dde6b88946ec61b7ef6d15fa0",
+          "message": "merge: main 받기(PR 267 뒤 checklist · context-notes 충돌 풀기)",
+          "at": "2026-12-18T00:18:17Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/7a991612f2bd4a5dde6b88946ec61b7ef6d15fa0"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/49995141419",
-        "at": "2026-12-17T06:48:32Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/50207193482",
+        "at": "2026-12-18T02:10:21Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-17T06:48:32.024Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/9WwxXSpqiC8JkepiJFLyRr3H7QfF"
+        "at": "2026-12-18T02:10:21.458Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/C13czrbHPgb673wRyRkZHv9bPko4"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "마지막 커밋 12/15 · CI 초록",
+      "note": "오늘 2커밋 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
-          "sha": "842b362600085bfcdf07372a64eb193fb5133b24",
-          "message": "docs: 12-15 11:57 배포 기록 (a1ae026 · 세대 24 그대로 · 화면 여백)",
-          "at": "2026-12-15T02:58:44Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/842b362600085bfcdf07372a64eb193fb5133b24"
+          "sha": "91974da528ab73a1631abf0d25ca29181a7b6034",
+          "message": "docs: 12-18 09:29 배포 기록 (16e1d93 · 세대 24 → 25 · PO 관리 개발 전용)",
+          "at": "2026-12-18T00:34:50Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/91974da528ab73a1631abf0d25ca29181a7b6034"
+        },
+        {
+          "sha": "16e1d932d8e3ddbd505b16ed79019116b5b7c68d",
+          "message": "feat(po): PO 관리 4단계 — 세대 25 · 개발 전용 화면 · 이관 도구 · 대기 메일(기본 꺼짐)",
+          "at": "2026-12-18T00:18:00Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/16e1d932d8e3ddbd505b16ed79019116b5b7c68d"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/49451231196",
-        "at": "2026-12-15T02:58:50Z"
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/50193617499",
+        "at": "2026-12-18T00:34:55Z"
       }
     },
     {
@@ -74,14 +86,20 @@
       "id": "estate-ledger",
       "name": "Estate Ledger",
       "status": "ok",
-      "note": "마지막 커밋 어제",
+      "note": "오늘 2커밋",
       "repoUrl": "https://github.com/munansa1003/estate-ledger",
       "commits": [
         {
-          "sha": "3e2e6b285cc14dcae0aabf27f56163fbadd0a136",
-          "message": "Merge pull request #23 from munansa1003/claude/project-thread-muaqn3-audit-p2",
-          "at": "2026-12-17T11:25:32Z",
-          "url": "https://github.com/munansa1003/estate-ledger/commit/3e2e6b285cc14dcae0aabf27f56163fbadd0a136"
+          "sha": "d875012d381d55a0fcdb64b2ca9cf10905845990",
+          "message": "Merge pull request #25 from munansa1003/claude/project-thread-muaqn3-readonly-db",
+          "at": "2026-12-17T23:36:34Z",
+          "url": "https://github.com/munansa1003/estate-ledger/commit/d875012d381d55a0fcdb64b2ca9cf10905845990"
+        },
+        {
+          "sha": "5cdf25f98ac4928559b93b7f85eb161c5f2b01a3",
+          "message": "Merge pull request #24 from munansa1003/claude/project-thread-muaqn3-golden-v03",
+          "at": "2026-12-17T23:36:18Z",
+          "url": "https://github.com/munansa1003/estate-ledger/commit/5cdf25f98ac4928559b93b7f85eb161c5f2b01a3"
         }
       ],
       "ci": {
@@ -92,9 +110,15 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "오늘 1커밋 · CI 초록 · 배포 정상 03:14",
+      "note": "오늘 2커밋 · CI 초록 · 배포 정상 09:57",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
+        {
+          "sha": "9c0b8afaf38545bb7592f41b87b84633df71d3c9",
+          "message": "chore(earnings): morning run 2026-12-18T00:56:13Z",
+          "at": "2026-12-18T00:56:13Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/9c0b8afaf38545bb7592f41b87b84633df71d3c9"
+        },
         {
           "sha": "6895f31107c77d816c0ae1f292a413d29331da51",
           "message": "chore(earnings): evening run 2026-12-17T18:13:40Z",
@@ -109,8 +133,8 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-17T18:14:51.934Z",
-        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/2yVXre1e7vzTFtw62Go3f3bQxmtf"
+        "at": "2026-12-18T00:57:03.452Z",
+        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/6jDPJ5Wjx2rK8QyKZS1aQLokfKJL"
       }
     },
     {
@@ -252,7 +276,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-17T22:52:15.715Z",
+  "lastRunAt": "2026-12-18T02:27:53.216Z",
   "sources": [
     {
       "source": "github",
