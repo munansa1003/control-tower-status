@@ -92,14 +92,20 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 09:57",
+      "note": "오늘 2커밋 · CI 초록 · 배포 정상 10:11",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
-          "sha": "9c0b8afaf38545bb7592f41b87b84633df71d3c9",
-          "message": "chore(earnings): morning run 2026-12-18T00:56:13Z",
-          "at": "2026-12-18T00:56:13Z",
-          "url": "https://github.com/munansa1003/us-value-lab/commit/9c0b8afaf38545bb7592f41b87b84633df71d3c9"
+          "sha": "49797075ce4c252b7523ec5fd60e2990da2d3466",
+          "message": "chore(screen): weekly refresh 2026-12-19T01:11:31Z",
+          "at": "2026-12-19T01:11:31Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/49797075ce4c252b7523ec5fd60e2990da2d3466"
+        },
+        {
+          "sha": "f8c972713075aaccdd67c1104efa81f92fbee92f",
+          "message": "chore(earnings): morning run 2026-12-19T00:50:14Z",
+          "at": "2026-12-19T00:50:14Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/f8c972713075aaccdd67c1104efa81f92fbee92f"
         }
       ],
       "ci": {
@@ -109,8 +115,8 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-18T00:57:03.452Z",
-        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/6jDPJ5Wjx2rK8QyKZS1aQLokfKJL"
+        "at": "2026-12-19T01:11:34.719Z",
+        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/wEo5NL8wZxonoy61qhaM4KjPcCo7"
       }
     },
     {
@@ -264,7 +270,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-19T00:40:28.414Z",
+  "lastRunAt": "2026-12-19T06:24:59.094Z",
   "sources": [
     {
       "source": "github",
