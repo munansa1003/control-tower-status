@@ -184,26 +184,26 @@
       "id": "jaegyeong-study",
       "name": "Jaegyeong Study",
       "status": "ok",
-      "note": "오늘 9커밋 · 배포 정상 08:46",
+      "note": "오늘 16커밋 · 배포 정상 15:40",
       "repoUrl": "https://github.com/munansa1003/jaegyeong-study",
       "commits": [
         {
-          "sha": "7626d9f226ad2d7381da1ebcbf28af45b531993a",
-          "message": "마침표로 끝나던 AI 문항의 질문을 물음표로 통일",
-          "at": "2026-12-18T23:46:20Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/7626d9f226ad2d7381da1ebcbf28af45b531993a"
+          "sha": "c9d1cf58b987bc22fa1253073bea7bdc4d0274f9",
+          "message": "세무회계 개념과 해설 문장 정리, 캐시 버전 v36",
+          "at": "2026-12-19T06:40:10Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/c9d1cf58b987bc22fa1253073bea7bdc4d0274f9"
         },
         {
-          "sha": "b662344be69cbc02b7e1e4018f376a28066d7d63",
-          "message": "Antigravity 검수에 따라 문항 2개의 문장부호를 물음표로 고침",
-          "at": "2026-12-18T23:46:20Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/b662344be69cbc02b7e1e4018f376a28066d7d63"
+          "sha": "f5474b2a01e219142bb3ec3a9b6efa8c3a48886a",
+          "message": "세무회계 소득세 개념 13개 절 추가",
+          "at": "2026-12-19T06:40:10Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/f5474b2a01e219142bb3ec3a9b6efa8c3a48886a"
         },
         {
-          "sha": "dea5e9866b0515e500cf8de80ad86d0d029bfb64",
-          "message": "기출과 비슷한 재무회계 AI 문항 29개를 같은 ID로 새로 출제",
-          "at": "2026-12-18T23:46:20Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/dea5e9866b0515e500cf8de80ad86d0d029bfb64"
+          "sha": "47f379c8a521ace2aeda87bd2a110b9974180940",
+          "message": "세무회계 법인세 개념 15개 절 추가",
+          "at": "2026-12-19T06:40:10Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/47f379c8a521ace2aeda87bd2a110b9974180940"
         }
       ],
       "ci": {
@@ -211,8 +211,8 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-18T23:46:24.261Z",
-        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/49cp2qAf75fBCCX5TupZxmEswd8p"
+        "at": "2026-12-19T06:40:13.870Z",
+        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/C5HfQ86FWpc2LoBFNtA4mqFHcdSf"
       }
     },
     {
@@ -270,7 +270,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-19T06:24:59.094Z",
+  "lastRunAt": "2026-12-19T13:20:59.365Z",
   "sources": [
     {
       "source": "github",
