@@ -4,7 +4,7 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 14:03",
+      "note": "마지막 커밋 12/18 · CI 초록 · 배포 정상 14:03",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
@@ -29,7 +29,7 @@
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록",
+      "note": "마지막 커밋 12/18 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
@@ -74,7 +74,7 @@
       "id": "estate-ledger",
       "name": "Estate Ledger",
       "status": "ok",
-      "note": "마지막 커밋 어제",
+      "note": "마지막 커밋 12/18",
       "repoUrl": "https://github.com/munansa1003/estate-ledger",
       "commits": [
         {
@@ -92,7 +92,7 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "오늘 2커밋 · CI 초록 · 배포 정상 10:11",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 10:11",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
@@ -100,12 +100,6 @@
           "message": "chore(screen): weekly refresh 2026-12-19T01:11:31Z",
           "at": "2026-12-19T01:11:31Z",
           "url": "https://github.com/munansa1003/us-value-lab/commit/49797075ce4c252b7523ec5fd60e2990da2d3466"
-        },
-        {
-          "sha": "f8c972713075aaccdd67c1104efa81f92fbee92f",
-          "message": "chore(earnings): morning run 2026-12-19T00:50:14Z",
-          "at": "2026-12-19T00:50:14Z",
-          "url": "https://github.com/munansa1003/us-value-lab/commit/f8c972713075aaccdd67c1104efa81f92fbee92f"
         }
       ],
       "ci": {
@@ -184,26 +178,26 @@
       "id": "jaegyeong-study",
       "name": "Jaegyeong Study",
       "status": "ok",
-      "note": "오늘 16커밋 · 배포 정상 15:40",
+      "note": "오늘 5커밋 · 배포 정상 01:56",
       "repoUrl": "https://github.com/munansa1003/jaegyeong-study",
       "commits": [
         {
-          "sha": "c9d1cf58b987bc22fa1253073bea7bdc4d0274f9",
-          "message": "세무회계 개념과 해설 문장 정리, 캐시 버전 v36",
-          "at": "2026-12-19T06:40:10Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/c9d1cf58b987bc22fa1253073bea7bdc4d0274f9"
+          "sha": "f8b70f541134417eef721c48df4508828c2a49ba",
+          "message": "원가관리회계 11장 개념 문항 교체와 요약 문장 정리",
+          "at": "2026-12-19T16:56:35Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/f8b70f541134417eef721c48df4508828c2a49ba"
         },
         {
-          "sha": "f5474b2a01e219142bb3ec3a9b6efa8c3a48886a",
-          "message": "세무회계 소득세 개념 13개 절 추가",
-          "at": "2026-12-19T06:40:10Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/f5474b2a01e219142bb3ec3a9b6efa8c3a48886a"
+          "sha": "21ab34023de02130d3982de09c184ac76411d928",
+          "message": "원가관리회계 표기 통일, 캐시 버전 v37",
+          "at": "2026-12-19T16:56:35Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/21ab34023de02130d3982de09c184ac76411d928"
         },
         {
-          "sha": "47f379c8a521ace2aeda87bd2a110b9974180940",
-          "message": "세무회계 법인세 개념 15개 절 추가",
-          "at": "2026-12-19T06:40:10Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/47f379c8a521ace2aeda87bd2a110b9974180940"
+          "sha": "80fa575252361ab5200d6875b87653182101179c",
+          "message": "원가관리회계 10~11장 검수 반영, 교재 문항 48개 추가",
+          "at": "2026-12-19T16:56:35Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/80fa575252361ab5200d6875b87653182101179c"
         }
       ],
       "ci": {
@@ -211,8 +205,8 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-19T06:40:13.870Z",
-        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/C5HfQ86FWpc2LoBFNtA4mqFHcdSf"
+        "at": "2026-12-19T16:56:39.395Z",
+        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/HMABhUjPAKfXydQntjtkHRzyii2n"
       }
     },
     {
@@ -244,7 +238,7 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 2커밋 · 배포 정상 06:11",
+      "note": "마지막 커밋 어제 · 배포 정상 06:11",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
@@ -252,12 +246,6 @@
           "message": "chore(news): 2026-12-19 확정판 자동 생성",
           "at": "2026-12-18T21:11:31Z",
           "url": "https://github.com/munansa1003/Daniel-daily-news/commit/2420ee57c6eded38463eefe1436e3800114dd52e"
-        },
-        {
-          "sha": "fbf80a682b4f2f57aa97c3dba6deaf8e115951dc",
-          "message": "chore(news): 2026-12-19 다이제스트 자동 생성",
-          "at": "2026-12-18T18:48:33Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/fbf80a682b4f2f57aa97c3dba6deaf8e115951dc"
         }
       ],
       "ci": {
@@ -270,7 +258,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-19T13:20:59.365Z",
+  "lastRunAt": "2026-12-19T18:32:18.390Z",
   "sources": [
     {
       "source": "github",
