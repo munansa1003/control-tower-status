@@ -178,26 +178,26 @@
       "id": "jaegyeong-study",
       "name": "Jaegyeong Study",
       "status": "ok",
-      "note": "오늘 6커밋 · 배포 정상 00:41",
+      "note": "오늘 9커밋 · 배포 정상 08:46",
       "repoUrl": "https://github.com/munansa1003/jaegyeong-study",
       "commits": [
         {
-          "sha": "a956b8e2657d2ee39cd44852406bf60d4296bd43",
-          "message": "재무회계 한국어 표현을 다듬고 캐시 버전을 올림",
-          "at": "2026-12-18T15:41:45Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/a956b8e2657d2ee39cd44852406bf60d4296bd43"
+          "sha": "7626d9f226ad2d7381da1ebcbf28af45b531993a",
+          "message": "마침표로 끝나던 AI 문항의 질문을 물음표로 통일",
+          "at": "2026-12-18T23:46:20Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/7626d9f226ad2d7381da1ebcbf28af45b531993a"
         },
         {
-          "sha": "c538e2cab34787f6ff50d92c5ccb5dd1f224b9fb",
-          "message": "재무회계 AI 문항 중 기출과 거의 같은 49개를 같은 ID로 새로 출제",
-          "at": "2026-12-18T15:41:45Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/c538e2cab34787f6ff50d92c5ccb5dd1f224b9fb"
+          "sha": "b662344be69cbc02b7e1e4018f376a28066d7d63",
+          "message": "Antigravity 검수에 따라 문항 2개의 문장부호를 물음표로 고침",
+          "at": "2026-12-18T23:46:20Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/b662344be69cbc02b7e1e4018f376a28066d7d63"
         },
         {
-          "sha": "fad41008359ec640da0081e2c5295fe39d948012",
-          "message": "재무회계 개념 요약에 교재 대비 빠진 개념 보강",
-          "at": "2026-12-18T15:41:45Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/fad41008359ec640da0081e2c5295fe39d948012"
+          "sha": "dea5e9866b0515e500cf8de80ad86d0d029bfb64",
+          "message": "기출과 비슷한 재무회계 AI 문항 29개를 같은 ID로 새로 출제",
+          "at": "2026-12-18T23:46:20Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/dea5e9866b0515e500cf8de80ad86d0d029bfb64"
         }
       ],
       "ci": {
@@ -205,8 +205,8 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-18T15:41:49.884Z",
-        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/BaWo91rYqrxK5eCwDkBkDjCxxJrg"
+        "at": "2026-12-18T23:46:24.261Z",
+        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/49cp2qAf75fBCCX5TupZxmEswd8p"
       }
     },
     {
@@ -264,7 +264,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-18T21:13:09.432Z",
+  "lastRunAt": "2026-12-19T00:40:28.414Z",
   "sources": [
     {
       "source": "github",
