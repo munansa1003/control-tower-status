@@ -238,14 +238,14 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "마지막 커밋 어제 · 배포 정상 06:11",
+      "note": "오늘 1커밋 · 배포 정상 03:47",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "2420ee57c6eded38463eefe1436e3800114dd52e",
-          "message": "chore(news): 2026-12-19 확정판 자동 생성",
-          "at": "2026-12-18T21:11:31Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/2420ee57c6eded38463eefe1436e3800114dd52e"
+          "sha": "609e76a67a8d1f62d656926cab4bba7556b53c9b",
+          "message": "chore(news): 2026-12-20 다이제스트 자동 생성",
+          "at": "2026-12-19T18:47:54Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/609e76a67a8d1f62d656926cab4bba7556b53c9b"
         }
       ],
       "ci": {
@@ -253,12 +253,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-18T21:11:34.680Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/2JtKiCnm3F6QcWJdWpxDFWuunrED"
+        "at": "2026-12-19T18:47:57.721Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/CdQeCmKrXP8LMKopjVzBi6uqwN3a"
       }
     }
   ],
-  "lastRunAt": "2026-12-19T18:32:18.390Z",
+  "lastRunAt": "2026-12-19T22:15:50.731Z",
   "sources": [
     {
       "source": "github",
