@@ -92,7 +92,7 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 10:11",
+      "note": "마지막 커밋 12/19 · CI 초록 · 배포 정상 10:11",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
@@ -178,7 +178,7 @@
       "id": "jaegyeong-study",
       "name": "Jaegyeong Study",
       "status": "ok",
-      "note": "오늘 5커밋 · 배포 정상 01:56",
+      "note": "마지막 커밋 어제 · 배포 정상 01:56",
       "repoUrl": "https://github.com/munansa1003/jaegyeong-study",
       "commits": [
         {
@@ -186,18 +186,6 @@
           "message": "원가관리회계 11장 개념 문항 교체와 요약 문장 정리",
           "at": "2026-12-19T16:56:35Z",
           "url": "https://github.com/munansa1003/jaegyeong-study/commit/f8b70f541134417eef721c48df4508828c2a49ba"
-        },
-        {
-          "sha": "21ab34023de02130d3982de09c184ac76411d928",
-          "message": "원가관리회계 표기 통일, 캐시 버전 v37",
-          "at": "2026-12-19T16:56:35Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/21ab34023de02130d3982de09c184ac76411d928"
-        },
-        {
-          "sha": "80fa575252361ab5200d6875b87653182101179c",
-          "message": "원가관리회계 10~11장 검수 반영, 교재 문항 48개 추가",
-          "at": "2026-12-19T16:56:35Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/80fa575252361ab5200d6875b87653182101179c"
         }
       ],
       "ci": {
@@ -238,7 +226,7 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 1커밋 · 배포 정상 03:47",
+      "note": "마지막 커밋 어제 · 배포 정상 03:47",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
@@ -258,7 +246,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-20T13:29:38.826Z",
+  "lastRunAt": "2026-12-20T18:33:29.775Z",
   "sources": [
     {
       "source": "github",
