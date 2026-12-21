@@ -4,45 +4,69 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 12/18 · CI 초록 · 배포 정상 14:03",
+      "note": "오늘 5커밋 · CI 초록 · 배포 정상 11:11",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "b727aaabfbef1be4d8a855c1e93b100171036baa",
-          "message": "Merge pull request #269 from munansa1003/claude/project-thread-5c7bgw",
-          "at": "2026-12-18T05:03:07Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/b727aaabfbef1be4d8a855c1e93b100171036baa"
+          "sha": "7d66afb54b84ae9b5d02c18ff8f76534114f01b5",
+          "message": "Merge pull request #271 from munansa1003/claude/project-thread-k55jo3",
+          "at": "2026-12-21T02:11:47Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/7d66afb54b84ae9b5d02c18ff8f76534114f01b5"
+        },
+        {
+          "sha": "72e1235658b7e0b5e6ce7caf1d69d6b8905bfb7f",
+          "message": "자동백업 서버 방식 — 사람 결정 11개 기록(§12 결정 표)",
+          "at": "2026-12-21T01:51:57Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/72e1235658b7e0b5e6ce7caf1d69d6b8905bfb7f"
+        },
+        {
+          "sha": "a009f71ffd90a44368472e8c85ac834b407e371b",
+          "message": "Merge pull request #270 from munansa1003/claude/project-thread-k55jo3",
+          "at": "2026-12-21T01:43:11Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/a009f71ffd90a44368472e8c85ac834b407e371b"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/50229216557",
-        "at": "2026-12-18T05:03:10Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/50712557543",
+        "at": "2026-12-21T02:11:51Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-18T05:03:10.538Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/8vQvkMZ2psj4vuGPpzcoDCenP9wJ"
+        "at": "2026-12-21T02:11:50.842Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/5zcimdMKpDwWe3acd1ww7k4aGdtK"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "마지막 커밋 12/18 · CI 초록",
+      "note": "오늘 3커밋 · CI 진행 중",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
-          "sha": "130d5876b1d1a682309cd5d725fc708f64d555c3",
-          "message": "docs: 12-18 배포 기록 — 13:33 14f8ebd · 13:44 운영 이관 145건 · 14:23 026de70 PO 개통(세대 25 → 26) + 알림 2일 전",
-          "at": "2026-12-18T05:28:19Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/130d5876b1d1a682309cd5d725fc708f64d555c3"
+          "sha": "8ff768ee5f556e010eb55be8560570b50d94701a",
+          "message": "style(po): 복사 단추는 아이콘(⧉)만 — 이름은 title · aria-label 로 남김",
+          "at": "2026-12-21T02:15:37Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/8ff768ee5f556e010eb55be8560570b50d94701a"
+        },
+        {
+          "sha": "46059a85f6b8f15d1baabca649deb76b89738d9f",
+          "message": "docs: 12-21 배포 기록 — 10:41 4426295 PO 접수 복사(세대 26 그대로)",
+          "at": "2026-12-21T01:44:21Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/46059a85f6b8f15d1baabca649deb76b89738d9f"
+        },
+        {
+          "sha": "44262950b03825e113e8f023b4518f49b6f68f6f",
+          "message": "feat(po): 접수 복사 — 상세에서 «복사해 새 접수» · 금액은 서버가 복사(금형비 제외) · 새 접수 창에 메모 칸",
+          "at": "2026-12-21T01:36:37Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/44262950b03825e113e8f023b4518f49b6f68f6f"
         }
       ],
       "ci": {
-        "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/50232483826",
-        "at": "2026-12-18T05:28:24Z"
+        "state": "running",
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/50713022895",
+        "at": "2026-12-21T02:15:43Z"
       }
     },
     {
@@ -74,14 +98,14 @@
       "id": "estate-ledger",
       "name": "Estate Ledger",
       "status": "ok",
-      "note": "마지막 커밋 12/18",
+      "note": "오늘 1커밋",
       "repoUrl": "https://github.com/munansa1003/estate-ledger",
       "commits": [
         {
-          "sha": "d875012d381d55a0fcdb64b2ca9cf10905845990",
-          "message": "Merge pull request #25 from munansa1003/claude/project-thread-muaqn3-readonly-db",
-          "at": "2026-12-17T23:36:34Z",
-          "url": "https://github.com/munansa1003/estate-ledger/commit/d875012d381d55a0fcdb64b2ca9cf10905845990"
+          "sha": "b5e67ee68b302c463e335c6543f72b4aeb486d8c",
+          "message": "chore: weekly digest inbox (2026-12-20)",
+          "at": "2026-12-20T22:46:44Z",
+          "url": "https://github.com/munansa1003/estate-ledger/commit/b5e67ee68b302c463e335c6543f72b4aeb486d8c"
         }
       ],
       "ci": {
@@ -178,14 +202,20 @@
       "id": "jaegyeong-study",
       "name": "Jaegyeong Study",
       "status": "ok",
-      "note": "마지막 커밋 어제 · 배포 정상 01:56",
+      "note": "오늘 2커밋 · 배포 정상 10:42",
       "repoUrl": "https://github.com/munansa1003/jaegyeong-study",
       "commits": [
         {
-          "sha": "f8b70f541134417eef721c48df4508828c2a49ba",
-          "message": "원가관리회계 11장 개념 문항 교체와 요약 문장 정리",
-          "at": "2026-12-19T16:56:35Z",
-          "url": "https://github.com/munansa1003/jaegyeong-study/commit/f8b70f541134417eef721c48df4508828c2a49ba"
+          "sha": "e230c205ff8d4d18f2e4c83c5345c78e12a04c74",
+          "message": "실제 기출 회차별 시험지 화면 추가 (2단계)",
+          "at": "2026-12-21T01:42:22Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/e230c205ff8d4d18f2e4c83c5345c78e12a04c74"
+        },
+        {
+          "sha": "e67b5cb1829edfc1693bb59c6c0283d4c1900e83",
+          "message": "실제 기출 2022년 90~97회 960문항 추가와 단원별 문제 거르기",
+          "at": "2026-12-20T23:59:27Z",
+          "url": "https://github.com/munansa1003/jaegyeong-study/commit/e67b5cb1829edfc1693bb59c6c0283d4c1900e83"
         }
       ],
       "ci": {
@@ -193,8 +223,8 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-19T16:56:39.395Z",
-        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/HMABhUjPAKfXydQntjtkHRzyii2n"
+        "at": "2026-12-21T01:42:26.389Z",
+        "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/ZSZX987Qk5z7VS1LphsVMYhsQae1"
       }
     },
     {
@@ -246,7 +276,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-20T22:31:20.277Z",
+  "lastRunAt": "2026-12-21T02:17:08.753Z",
   "sources": [
     {
       "source": "github",
