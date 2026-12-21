@@ -4,69 +4,69 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "오늘 5커밋 · CI 초록 · 배포 정상 11:11",
+      "note": "오늘 27커밋 · CI 초록 · 배포 정상 16:20",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "7d66afb54b84ae9b5d02c18ff8f76534114f01b5",
-          "message": "Merge pull request #271 from munansa1003/claude/project-thread-k55jo3",
-          "at": "2026-12-21T02:11:47Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/7d66afb54b84ae9b5d02c18ff8f76534114f01b5"
+          "sha": "af6f9f9b4fe4f637fcb4a206cad34f3b4ef2a7e6",
+          "message": "Merge pull request #276 from munansa1003/claude/project-thread-he5pj9",
+          "at": "2026-12-21T07:20:33Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/af6f9f9b4fe4f637fcb4a206cad34f3b4ef2a7e6"
         },
         {
-          "sha": "72e1235658b7e0b5e6ce7caf1d69d6b8905bfb7f",
-          "message": "자동백업 서버 방식 — 사람 결정 11개 기록(§12 결정 표)",
-          "at": "2026-12-21T01:51:57Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/72e1235658b7e0b5e6ce7caf1d69d6b8905bfb7f"
+          "sha": "6fbc23aaf44dfe640cc8034f63483ee130de0142",
+          "message": "Merge remote-tracking branch 'origin/main' into claude/project-thread-he5pj9",
+          "at": "2026-12-21T07:16:10Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/6fbc23aaf44dfe640cc8034f63483ee130de0142"
         },
         {
-          "sha": "a009f71ffd90a44368472e8c85ac834b407e371b",
-          "message": "Merge pull request #270 from munansa1003/claude/project-thread-k55jo3",
-          "at": "2026-12-21T01:43:11Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/a009f71ffd90a44368472e8c85ac834b407e371b"
+          "sha": "369b511ff5ebce204e1256922e8352492e02b93e",
+          "message": "Merge pull request #277 from munansa1003/claude/purchase-chain-real-flow",
+          "at": "2026-12-21T07:13:10Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/369b511ff5ebce204e1256922e8352492e02b93e"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/50712557543",
-        "at": "2026-12-21T02:11:51Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/50750380314",
+        "at": "2026-12-21T07:20:36Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-21T02:11:50.842Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/5zcimdMKpDwWe3acd1ww7k4aGdtK"
+        "at": "2026-12-21T07:20:36.282Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/6YnqxoDSyKwEiLhHZWvPcrDXUVqD"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "오늘 3커밋 · CI 진행 중",
+      "note": "오늘 7커밋 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
-          "sha": "8ff768ee5f556e010eb55be8560570b50d94701a",
-          "message": "style(po): 복사 단추는 아이콘(⧉)만 — 이름은 title · aria-label 로 남김",
-          "at": "2026-12-21T02:15:37Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/8ff768ee5f556e010eb55be8560570b50d94701a"
+          "sha": "f851c69ebd11e1313adad91c0b6bb957197e3381",
+          "message": "test(mail): smtp 흐름 검사 — 10ms 고정 대기 대신 «보내는 중» 이 될 때까지 기다림 · 닫기 1번 단언",
+          "at": "2026-12-21T06:09:46Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/f851c69ebd11e1313adad91c0b6bb957197e3381"
         },
         {
-          "sha": "46059a85f6b8f15d1baabca649deb76b89738d9f",
-          "message": "docs: 12-21 배포 기록 — 10:41 4426295 PO 접수 복사(세대 26 그대로)",
-          "at": "2026-12-21T01:44:21Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/46059a85f6b8f15d1baabca649deb76b89738d9f"
+          "sha": "511d123b60410161521e949879e0b5b75f742952",
+          "message": "docs: 12-21 배포 기록 — 14:21 b105db9 PO 대시보드(세대 26 그대로)",
+          "at": "2026-12-21T05:22:22Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/511d123b60410161521e949879e0b5b75f742952"
         },
         {
-          "sha": "44262950b03825e113e8f023b4518f49b6f68f6f",
-          "message": "feat(po): 접수 복사 — 상세에서 «복사해 새 접수» · 금액은 서버가 복사(금형비 제외) · 새 접수 창에 메모 칸",
-          "at": "2026-12-21T01:36:37Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/44262950b03825e113e8f023b4518f49b6f68f6f"
+          "sha": "b105db9a68393c1e6c3b9f68952f4714e5978bdb",
+          "message": "feat(po): PO 대시보드 — PO 관리 첫 화면 · 연도별 월별 집계 · 할 일 칸에서 목록으로 · 금액은 부여된 사람만",
+          "at": "2026-12-21T05:05:32Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/b105db9a68393c1e6c3b9f68952f4714e5978bdb"
         }
       ],
       "ci": {
-        "state": "running",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/50713022895",
-        "at": "2026-12-21T02:15:43Z"
+        "state": "success",
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/50740748905",
+        "at": "2026-12-21T06:10:00Z"
       }
     },
     {
@@ -256,9 +256,15 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 1커밋 · 배포 정상 03:48",
+      "note": "오늘 2커밋 · 배포 정상 16:23",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
+        {
+          "sha": "bfd9e1590c772a5259429b6e9e05bdae1499081d",
+          "message": "chore(news): 2026-12-21 석간 자동 생성",
+          "at": "2026-12-21T07:23:26Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/bfd9e1590c772a5259429b6e9e05bdae1499081d"
+        },
         {
           "sha": "4a5f94836cee8b7a1d5bd91d78e36bf800c690de",
           "message": "chore(news): 2026-12-21 다이제스트 자동 생성",
@@ -271,12 +277,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-20T18:48:30.129Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/FszXEubYrMZrsGS65EFebnerb38e"
+        "at": "2026-12-21T07:23:29.465Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/Fyu24MHRKQhBbirAe9WdZpifczv4"
       }
     }
   ],
-  "lastRunAt": "2026-12-21T02:17:08.753Z",
+  "lastRunAt": "2026-12-21T09:14:23.565Z",
   "sources": [
     {
       "source": "github",
