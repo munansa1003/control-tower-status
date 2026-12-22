@@ -1,7 +1,7 @@
 {
   "version": 1,
   "ci": {
-    "control-tower": "success",
+    "control-tower": "running",
     "daniel-daily-news": "none",
     "daniel-tracker": "success",
     "dyp-proto-team": "success",
