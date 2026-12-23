@@ -4,7 +4,7 @@
     "control-tower": "success",
     "daniel-daily-news": "none",
     "daniel-tracker": "success",
-    "dyp-proto-team": "success",
+    "dyp-proto-team": "failure",
     "estate-ledger": "none",
     "jaegyeong-study": "none",
     "jjj-family-acb": "success",
@@ -27,6 +27,7 @@
     "vercel": 0
   },
   "lastSentAt": {
+    "ci-red:dyp-proto-team": 1797993156288,
     "ci-red:piston-issues": 1789972057961,
     "source-failing:github": 1788748228505
   }
