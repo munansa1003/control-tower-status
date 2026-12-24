@@ -4,37 +4,37 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "오늘 16커밋 · CI 초록 · 배포 정상 11:23",
+      "note": "오늘 27커밋 · CI 초록 · 배포 정상 14:47",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "4f7489b1a88fa0612a3851b755a63b6e440ca10e",
-          "message": "Merge pull request #297 from munansa1003/claude/project-thread-t1k98d",
-          "at": "2026-12-24T02:23:11Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/4f7489b1a88fa0612a3851b755a63b6e440ca10e"
+          "sha": "8f8f0ba20a65f7278324f395a1bb2e4ab1505b3a",
+          "message": "Merge pull request #300 from munansa1003/claude/project-thread-miea02",
+          "at": "2026-12-24T05:47:09Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/8f8f0ba20a65f7278324f395a1bb2e4ab1505b3a"
         },
         {
-          "sha": "c99a0bcbb1a4cd36bc862692562d378f8666b385",
-          "message": "docs: 비용 계획 [날짜 모두 비우기]에서 정한 것과 할 일 기록",
-          "at": "2026-12-24T01:03:37Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/c99a0bcbb1a4cd36bc862692562d378f8666b385"
+          "sha": "d52a1de8b7baed64335b61390bfa8aa5a907b4c2",
+          "message": "docs: PR 299 병합 기록",
+          "at": "2026-12-24T05:25:54Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/d52a1de8b7baed64335b61390bfa8aa5a907b4c2"
         },
         {
-          "sha": "5de7be758cda17444028db21ed5cd8cb644dea0d",
-          "message": "feat(구매): 비용 계획에 [날짜 모두 비우기] — 제품 날짜와 따로 적은 중도금 달을 한 번에 비운다",
-          "at": "2026-12-24T01:03:37Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/5de7be758cda17444028db21ed5cd8cb644dea0d"
+          "sha": "0f069d6695679481aa9c1e479a0214a5334135f7",
+          "message": "Merge main(PR 299) into claude/project-thread-miea02",
+          "at": "2026-12-24T05:25:47Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/0f069d6695679481aa9c1e479a0214a5334135f7"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51490942987",
-        "at": "2026-12-24T02:23:15Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51520693966",
+        "at": "2026-12-24T05:47:13Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-24T02:23:14.946Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/9ZtCKu1NdSCSHfafSnJa1AHFWfQL"
+        "at": "2026-12-24T05:47:12.678Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/57UYLoBCWYR83FPGjrjY9GoGhwkk"
       },
       "activity": {
         "end": "2026-12-24",
@@ -45,36 +45,36 @@
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "오늘 3커밋 · CI 초록",
+      "note": "오늘 5커밋 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
+        {
+          "sha": "9b2f94566e97803e3208cd05c987173e5f396636",
+          "message": "docs: 12-24 배포 기록 두 건 — 11:49 7625f5d 복사 단추 없애기 · 14:03 938a2b4 번호를 공유폴더에 적기",
+          "at": "2026-12-24T05:48:22Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/9b2f94566e97803e3208cd05c987173e5f396636"
+        },
+        {
+          "sha": "938a2b4d00fa4b825dbd57b1deb8f73aa208e11d",
+          "message": "주문서 번호: 5분마다 공유폴더에 한 줄씩 남긴다",
+          "at": "2026-12-24T04:46:21Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/938a2b4d00fa4b825dbd57b1deb8f73aa208e11d"
+        },
         {
           "sha": "7625f5dbc1f88798d2c5f30207519cedb65fe034",
           "message": "주문서 번호: 복사 단추와 «엑셀에 적으세요» 안내를 없앤다",
           "at": "2026-12-24T01:00:00Z",
           "url": "https://github.com/munansa1003/piston-issues/commit/7625f5dbc1f88798d2c5f30207519cedb65fe034"
-        },
-        {
-          "sha": "b87e300727157a130f3a5b5bbff4135c9f494ce6",
-          "message": "docs: 12-24 배포 기록 — 09:11 ed9c39f 주문서 번호만 웹에서 따기 (세대 29)",
-          "at": "2026-12-24T00:14:48Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/b87e300727157a130f3a5b5bbff4135c9f494ce6"
-        },
-        {
-          "sha": "ed9c39fc5c4f2789389b7a326be2c4d8e0e9d3e7",
-          "message": "주문서 번호만 웹에서 따기 — 27-001 부터 (세대 29)",
-          "at": "2026-12-23T23:06:47Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/ed9c39fc5c4f2789389b7a326be2c4d8e0e9d3e7"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/51494043913",
-        "at": "2026-12-24T02:43:52Z"
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/51520890633",
+        "at": "2026-12-24T05:48:37Z"
       },
       "activity": {
         "end": "2026-12-24",
-        "levels": "0000000000300231012003003322"
+        "levels": "0000000000300231012003003323"
       }
     },
     {
@@ -183,37 +183,37 @@
       "id": "daniel-tracker",
       "name": "Body Plan",
       "status": "ok",
-      "note": "오늘 7커밋 · CI 초록 · 배포 정상 10:02",
+      "note": "오늘 10커밋 · CI 초록 · 배포 정상 18:34",
       "repoUrl": "https://github.com/munansa1003/daniel-tracker",
       "commits": [
         {
-          "sha": "99f4b73d2e90c8f1e3aac91f5c66052a3293ed8f",
-          "message": "Merge pull request #139 from munansa1003/claude/strength-parts-lifts",
-          "at": "2026-12-24T01:02:48Z",
-          "url": "https://github.com/munansa1003/daniel-tracker/commit/99f4b73d2e90c8f1e3aac91f5c66052a3293ed8f"
+          "sha": "f51dc2ddc1a64f8eefe97f201683078ed09c380b",
+          "message": "Merge pull request #140 from munansa1003/claude/route-line-step3a",
+          "at": "2026-12-24T09:34:42Z",
+          "url": "https://github.com/munansa1003/daniel-tracker/commit/f51dc2ddc1a64f8eefe97f201683078ed09c380b"
         },
         {
-          "sha": "ebfaeef5e39d41abef4a299036c42ebc37a5b36e",
-          "message": "근력 창: 분을 안 바꾸면 소모 kcal 을 그대로 둔다 (감사 #139 F1)",
-          "at": "2026-12-24T00:25:41Z",
-          "url": "https://github.com/munansa1003/daniel-tracker/commit/ebfaeef5e39d41abef4a299036c42ebc37a5b36e"
+          "sha": "3c8ba2d6d6b4a4c7dc62b7a05736482ecf8d2366",
+          "message": "fix(route): 늦게 온 길을 서버의 지금 기록 위에 채우기 (감사 #140 F1·F2)",
+          "at": "2026-12-24T05:32:49Z",
+          "url": "https://github.com/munansa1003/daniel-tracker/commit/3c8ba2d6d6b4a4c7dc62b7a05736482ecf8d2366"
         },
         {
-          "sha": "dcffa6c223d965eb0e0e9e9084cdffb478e97eee",
-          "message": "근력 운동에 부위와 대표 종목 적기 (2걸음 2b)",
-          "at": "2026-12-23T23:55:18Z",
-          "url": "https://github.com/munansa1003/daniel-tracker/commit/dcffa6c223d965eb0e0e9e9084cdffb478e97eee"
+          "sha": "b8808406cb30f6da589a4efa28d601d10d479d3e",
+          "message": "달린 길 남기기와 길 그림 (3걸음 a)",
+          "at": "2026-12-24T04:58:09Z",
+          "url": "https://github.com/munansa1003/daniel-tracker/commit/b8808406cb30f6da589a4efa28d601d10d479d3e"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/daniel-tracker/actions/runs/51478676223",
-        "at": "2026-12-24T01:02:51Z"
+        "url": "https://github.com/munansa1003/daniel-tracker/actions/runs/51556762610",
+        "at": "2026-12-24T09:34:45Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-24T01:02:51.246Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/GWjLAYN43uWe1h9eS6ewkihEN5fg"
+        "at": "2026-12-24T09:34:45.782Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/HmDMYCrBTH79usJEWz7X5gKAsLy2"
       },
       "activity": {
         "end": "2026-12-24",
@@ -302,26 +302,26 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 3커밋 · 배포 정상 09:51",
+      "note": "오늘 7커밋 · 배포 정상 16:23",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "d1eb2451b50c9667a7c79b0053c518842317539c",
-          "message": "Merge pull request #131 from munansa1003/ui-unslop-15-window-index",
-          "at": "2026-12-24T00:51:04Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/d1eb2451b50c9667a7c79b0053c518842317539c"
+          "sha": "95f22dc7f8053bc02a99de6fd57edf2a414cba93",
+          "message": "chore(news): 2026-12-24 석간 자동 생성",
+          "at": "2026-12-24T07:23:17Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/95f22dc7f8053bc02a99de6fd57edf2a414cba93"
         },
         {
-          "sha": "0291a8ab885229ef3c29f138a7c6ecf5314c209b",
-          "message": "chore(news): 2026-12-24 확정판 자동 생성",
-          "at": "2026-12-23T21:11:06Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/0291a8ab885229ef3c29f138a7c6ecf5314c209b"
+          "sha": "e37fcd478bdeb3c238a2362b600a13115965dd0c",
+          "message": "Merge pull request #132 from munansa1003/ui-unslop-16-title-hanja",
+          "at": "2026-12-24T04:41:34Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/e37fcd478bdeb3c238a2362b600a13115965dd0c"
         },
         {
-          "sha": "8eee57b3cfbbec1c60be991a4ac8e6f1ec935592",
-          "message": "chore(news): 2026-12-24 다이제스트 자동 생성",
-          "at": "2026-12-23T18:49:00Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/8eee57b3cfbbec1c60be991a4ac8e6f1ec935592"
+          "sha": "6b25c62c3567b8c4465046f94753e9a55087c87c",
+          "message": "화면 다듬기 16 — agy · 코덱스 검수 반영",
+          "at": "2026-12-24T02:54:41Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/6b25c62c3567b8c4465046f94753e9a55087c87c"
         }
       ],
       "ci": {
@@ -329,16 +329,16 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-24T00:51:07.748Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/GwJvbTLnof7C5pwn5HEWhcGxWoZC"
+        "at": "2026-12-24T07:23:21.207Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/Emy37GqBgrnrzfNQrxycbZD7kC5f"
       },
       "activity": {
         "end": "2026-12-24",
-        "levels": "2112233333333332132222212232"
+        "levels": "2112233333333332132222212233"
       }
     }
   ],
-  "lastRunAt": "2026-12-24T03:25:17.156Z",
+  "lastRunAt": "2026-12-24T11:39:14.707Z",
   "sources": [
     {
       "source": "github",
