@@ -4,37 +4,37 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "오늘 14커밋 · CI 초록 · 배포 정상 11:39",
+      "note": "오늘 39커밋 · CI 초록 · 배포 정상 20:12",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "b5e5841d4759953c020797fe89306f2fe6250714",
-          "message": "Merge pull request #306 from munansa1003/claude/project-thread-miea02",
-          "at": "2026-12-25T02:39:40Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/b5e5841d4759953c020797fe89306f2fe6250714"
+          "sha": "294c6a4da0e8d231f24f057e80e49800723f65b4",
+          "message": "Merge pull request #310 from munansa1003/claude/project-thread-azc1sv",
+          "at": "2026-12-25T11:12:55Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/294c6a4da0e8d231f24f057e80e49800723f65b4"
         },
         {
-          "sha": "935b9bca4439be2973bf3cf2086e0b33b06605b5",
-          "message": "docs(cost): C-2b 에서 정한 것과 까닭 · OPS-12 완료 기록",
-          "at": "2026-12-25T02:24:22Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/935b9bca4439be2973bf3cf2086e0b33b06605b5"
+          "sha": "9616e771923fe05735021ab69fe81ca623f7b612",
+          "message": "docs: 적던 글 지키기 이어서 — 기록과 할 일",
+          "at": "2026-12-25T10:54:09Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/9616e771923fe05735021ab69fe81ca623f7b612"
         },
         {
-          "sha": "4d39d041f790b623d97bfde86fcd9855e79b287d",
-          "message": "feat(cost): 결재 올릴 때 비용 계획이 저절로 남는다고 안내한다 (C-2b)",
-          "at": "2026-12-25T02:23:33Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/4d39d041f790b623d97bfde86fcd9855e79b287d"
+          "sha": "f5da64a46f7580c8f62de6ab87b4e7707fd68bc9",
+          "message": "fix(app): 납품 · 재고 판은 저장이 끝난 뒤에 닫는다 — 못 하면 적던 글이 남는다",
+          "at": "2026-12-25T10:54:09Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/f5da64a46f7580c8f62de6ab87b4e7707fd68bc9"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51710972760",
-        "at": "2026-12-25T02:39:43Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51776017181",
+        "at": "2026-12-25T11:12:58Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-25T02:39:43.524Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/AY3oZR2x7wPfFidGYTdqnhEmwTty"
+        "at": "2026-12-25T11:12:58.205Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/7eyejBjhgCq9xD9Ca2xyg6mB6Yce"
       },
       "activity": {
         "end": "2026-12-25",
@@ -45,9 +45,15 @@
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "오늘 4커밋 · CI 초록",
+      "note": "오늘 5커밋 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
+        {
+          "sha": "f3a099b3624cb077ccd8fad340015236769f4d79",
+          "message": "feat(백업): 어디서 멈춰도 흔적이 남고, 첨부는 지문으로 보고, 복구 연습은 가짜 방에서 한다",
+          "at": "2026-12-25T09:08:27Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/f3a099b3624cb077ccd8fad340015236769f4d79"
+        },
         {
           "sha": "aa81f3f247d3554adbc8f12974036d6b63a4facd",
           "message": "docs(주문서): 여는 날을 2026-12-25 로 앞당김 — 번호와 작성을 같이 연다",
@@ -59,18 +65,12 @@
           "message": "feat(주문서): 번호를 지금부터 딴다 — 2026년에 따도 27-001 부터",
           "at": "2026-12-25T00:59:31Z",
           "url": "https://github.com/munansa1003/piston-issues/commit/4bffb84fad3da772e10587de5955e413aceeb561"
-        },
-        {
-          "sha": "bde1b3c16614a9089ca5f075bf202c469930dfbf",
-          "message": "docs(주문서): 12-25 배포 기록(cc8d834) — 여는 날 2027-01-01 을 적었다",
-          "at": "2026-12-25T00:44:09Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/bde1b3c16614a9089ca5f075bf202c469930dfbf"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/51699285495",
-        "at": "2026-12-25T01:08:30Z"
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/51760532027",
+        "at": "2026-12-25T09:09:01Z"
       },
       "activity": {
         "end": "2026-12-25",
@@ -183,29 +183,41 @@
       "id": "daniel-tracker",
       "name": "Body Plan",
       "status": "ok",
-      "note": "오늘 1커밋 · CI 초록 · 배포 정상 12:17",
+      "note": "오늘 4커밋 · CI 초록 · 배포 정상 18:09",
       "repoUrl": "https://github.com/munansa1003/daniel-tracker",
       "commits": [
         {
-          "sha": "0295ba5a33f2326b91f38f8fd1aaf1948c98b861",
-          "message": "Merge pull request #141 from munansa1003/claude/route-map-step3b",
-          "at": "2026-12-25T00:03:58Z",
-          "url": "https://github.com/munansa1003/daniel-tracker/commit/0295ba5a33f2326b91f38f8fd1aaf1948c98b861"
+          "sha": "07156daa9a403d9dbd1563a1e579b795beb39aab",
+          "message": "Merge pull request #142 from munansa1003/claude/safety-net-step4a",
+          "at": "2026-12-25T09:09:21Z",
+          "url": "https://github.com/munansa1003/daniel-tracker/commit/07156daa9a403d9dbd1563a1e579b795beb39aab"
+        },
+        {
+          "sha": "947c8327346e119cc247784a638a1ea98cdb3e28",
+          "message": "계정이 가 → 나 → 가로 돌아왔을 때 가의 알림 주소를 없애지 않게 (독립 감사 F1)",
+          "at": "2026-12-25T05:47:03Z",
+          "url": "https://github.com/munansa1003/daniel-tracker/commit/947c8327346e119cc247784a638a1ea98cdb3e28"
+        },
+        {
+          "sha": "09eba3ecad3b68160eebcd9ab8f3a77805cb7bce",
+          "message": "화면 하나가 고장 나도 흰 화면 안 되게 + 계정이 바뀌면 앞 계정 알림 끊기 (4걸음 a)",
+          "at": "2026-12-25T05:24:29Z",
+          "url": "https://github.com/munansa1003/daniel-tracker/commit/09eba3ecad3b68160eebcd9ab8f3a77805cb7bce"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/daniel-tracker/actions/runs/51690912982",
-        "at": "2026-12-25T00:04:01Z"
+        "url": "https://github.com/munansa1003/daniel-tracker/actions/runs/51760581095",
+        "at": "2026-12-25T09:09:24Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-25T03:17:42.409Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/3rpcJj2qWNd4bjN5ArvsczYdKJ6p"
+        "at": "2026-12-25T09:09:24.432Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/EvZ8jAHNLajRTUVdoQw1zvH1dPLG"
       },
       "activity": {
         "end": "2026-12-25",
-        "levels": "0000033033002000000003332231"
+        "levels": "0000033033002000000003332233"
       }
     },
     {
@@ -320,7 +332,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-25T06:21:04.083Z",
+  "lastRunAt": "2026-12-25T14:51:33.312Z",
   "sources": [
     {
       "source": "github",
