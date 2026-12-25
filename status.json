@@ -4,53 +4,77 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 22:54",
+      "note": "오늘 14커밋 · CI 초록 · 배포 정상 11:39",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "c3498aa4e331591ac03c751703c6092cfb9f86c7",
-          "message": "Merge pull request #303 from munansa1003/claude/project-thread-miea02",
-          "at": "2026-12-24T13:54:26Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/c3498aa4e331591ac03c751703c6092cfb9f86c7"
+          "sha": "b5e5841d4759953c020797fe89306f2fe6250714",
+          "message": "Merge pull request #306 from munansa1003/claude/project-thread-miea02",
+          "at": "2026-12-25T02:39:40Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/b5e5841d4759953c020797fe89306f2fe6250714"
+        },
+        {
+          "sha": "935b9bca4439be2973bf3cf2086e0b33b06605b5",
+          "message": "docs(cost): C-2b 에서 정한 것과 까닭 · OPS-12 완료 기록",
+          "at": "2026-12-25T02:24:22Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/935b9bca4439be2973bf3cf2086e0b33b06605b5"
+        },
+        {
+          "sha": "4d39d041f790b623d97bfde86fcd9855e79b287d",
+          "message": "feat(cost): 결재 올릴 때 비용 계획이 저절로 남는다고 안내한다 (C-2b)",
+          "at": "2026-12-25T02:23:33Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/4d39d041f790b623d97bfde86fcd9855e79b287d"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51599056025",
-        "at": "2026-12-24T13:54:30Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51710972760",
+        "at": "2026-12-25T02:39:43Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-24T13:54:30.197Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/2YhkbUfzfGYEyJHt7bRs8Je8vXQ2"
+        "at": "2026-12-25T02:39:43.524Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/AY3oZR2x7wPfFidGYTdqnhEmwTty"
       },
       "activity": {
         "end": "2026-12-25",
-        "levels": "0002333330333300323330033330"
+        "levels": "0002333330333300323330033333"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록",
+      "note": "오늘 4커밋 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
-          "sha": "861ce257cf587725aaf577ad3aeb094f87c9b88f",
-          "message": "docs: 주문서 작성 — 여는 날 2027-01-01 · 부서 칸 9개 · 운영 백업 사본으로 세대 29 → 30 올려 본 기록",
-          "at": "2026-12-24T13:54:53Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/861ce257cf587725aaf577ad3aeb094f87c9b88f"
+          "sha": "aa81f3f247d3554adbc8f12974036d6b63a4facd",
+          "message": "docs(주문서): 여는 날을 2026-12-25 로 앞당김 — 번호와 작성을 같이 연다",
+          "at": "2026-12-25T01:08:10Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/aa81f3f247d3554adbc8f12974036d6b63a4facd"
+        },
+        {
+          "sha": "4bffb84fad3da772e10587de5955e413aceeb561",
+          "message": "feat(주문서): 번호를 지금부터 딴다 — 2026년에 따도 27-001 부터",
+          "at": "2026-12-25T00:59:31Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/4bffb84fad3da772e10587de5955e413aceeb561"
+        },
+        {
+          "sha": "bde1b3c16614a9089ca5f075bf202c469930dfbf",
+          "message": "docs(주문서): 12-25 배포 기록(cc8d834) — 여는 날 2027-01-01 을 적었다",
+          "at": "2026-12-25T00:44:09Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/bde1b3c16614a9089ca5f075bf202c469930dfbf"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/51599156480",
-        "at": "2026-12-24T13:55:07Z"
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/51699285495",
+        "at": "2026-12-25T01:08:30Z"
       },
       "activity": {
         "end": "2026-12-25",
-        "levels": "0000000003002310120030033230"
+        "levels": "0000000003002310120030033233"
       }
     },
     {
@@ -159,29 +183,29 @@
       "id": "daniel-tracker",
       "name": "Body Plan",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 18:34",
+      "note": "오늘 1커밋 · CI 초록 · 배포 정상 12:17",
       "repoUrl": "https://github.com/munansa1003/daniel-tracker",
       "commits": [
         {
-          "sha": "f51dc2ddc1a64f8eefe97f201683078ed09c380b",
-          "message": "Merge pull request #140 from munansa1003/claude/route-line-step3a",
-          "at": "2026-12-24T09:34:42Z",
-          "url": "https://github.com/munansa1003/daniel-tracker/commit/f51dc2ddc1a64f8eefe97f201683078ed09c380b"
+          "sha": "0295ba5a33f2326b91f38f8fd1aaf1948c98b861",
+          "message": "Merge pull request #141 from munansa1003/claude/route-map-step3b",
+          "at": "2026-12-25T00:03:58Z",
+          "url": "https://github.com/munansa1003/daniel-tracker/commit/0295ba5a33f2326b91f38f8fd1aaf1948c98b861"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/daniel-tracker/actions/runs/51556762610",
-        "at": "2026-12-24T09:34:45Z"
+        "url": "https://github.com/munansa1003/daniel-tracker/actions/runs/51690912982",
+        "at": "2026-12-25T00:04:01Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-24T09:34:45.782Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/HmDMYCrBTH79usJEWz7X5gKAsLy2"
+        "at": "2026-12-25T03:17:42.409Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/3rpcJj2qWNd4bjN5ArvsczYdKJ6p"
       },
       "activity": {
         "end": "2026-12-25",
-        "levels": "0000033033002000000003332230"
+        "levels": "0000033033002000000003332231"
       }
     },
     {
@@ -237,29 +261,29 @@
       "id": "jjj-family-acb",
       "name": "JJJ ACB",
       "status": "ok",
-      "note": "마지막 커밋 12/11 · CI 초록 · 배포 정상 08:14",
+      "note": "오늘 1커밋 · CI 초록 · 배포 정상 09:05",
       "repoUrl": "https://github.com/munansa1003/jjj-family-ACB",
       "commits": [
         {
-          "sha": "e449e1f46753c35d37d0c4254f27b8a6f6538f16",
-          "message": "Merge pull request #5 from munansa1003/ci/actions-cost-trim",
-          "at": "2026-12-10T23:14:55Z",
-          "url": "https://github.com/munansa1003/jjj-family-ACB/commit/e449e1f46753c35d37d0c4254f27b8a6f6538f16"
+          "sha": "b35dccad98ff810558eaf9fe680d55bdb4c2bda3",
+          "message": "web: 가계부를 /acb/ 아래에서 뜨게 (가족 앱 조각 5a-1) (#6)",
+          "at": "2026-12-25T00:05:07Z",
+          "url": "https://github.com/munansa1003/jjj-family-ACB/commit/b35dccad98ff810558eaf9fe680d55bdb4c2bda3"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/jjj-family-ACB/actions/runs/48670496513",
-        "at": "2026-12-10T23:14:58Z"
+        "url": "https://github.com/munansa1003/jjj-family-ACB/actions/runs/51691065874",
+        "at": "2026-12-25T00:05:10Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-10T23:14:59.101Z",
-        "url": "https://vercel.com/munansa-2761s-projects/jjj-family-acb/G9Z7wDov2Jij1Y7XAyeQ2n6x13Tu"
+        "at": "2026-12-25T00:05:11.331Z",
+        "url": "https://vercel.com/munansa-2761s-projects/jjj-family-acb/4bUhJjztN2GjG2C2CzwN8Ftw44Sd"
       },
       "activity": {
         "end": "2026-12-25",
-        "levels": "0000000000000200000000000000"
+        "levels": "0000000000000200000000000001"
       }
     },
     {
@@ -296,7 +320,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-24T23:33:22.310Z",
+  "lastRunAt": "2026-12-25T06:21:04.083Z",
   "sources": [
     {
       "source": "github",
