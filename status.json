@@ -4,29 +4,29 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 20:12",
+      "note": "오늘 1커밋 · CI 초록 · 배포 정상 09:23",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "294c6a4da0e8d231f24f057e80e49800723f65b4",
-          "message": "Merge pull request #310 from munansa1003/claude/project-thread-azc1sv",
-          "at": "2026-12-25T11:12:55Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/294c6a4da0e8d231f24f057e80e49800723f65b4"
+          "sha": "4579714929d9b0c0e8f0b5bd37c17eabc92da7ff",
+          "message": "Merge pull request #311 from munansa1003/claude/project-thread-tfm1b3",
+          "at": "2026-12-26T00:23:19Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/4579714929d9b0c0e8f0b5bd37c17eabc92da7ff"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51776017181",
-        "at": "2026-12-25T11:12:58Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51870344706",
+        "at": "2026-12-26T00:23:23Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-25T11:12:58.205Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/7eyejBjhgCq9xD9Ca2xyg6mB6Yce"
+        "at": "2026-12-26T00:23:23.574Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/GgF1ePggxSMcregKP4wQn8c5sinQ"
       },
       "activity": {
         "end": "2026-12-26",
-        "levels": "0023333303333003233300333330"
+        "levels": "0023333303333003233300333331"
       }
     },
     {
@@ -296,7 +296,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-25T20:37:19.482Z",
+  "lastRunAt": "2026-12-26T01:17:28.423Z",
   "sources": [
     {
       "source": "github",
