@@ -4,29 +4,41 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "오늘 1커밋 · CI 초록 · 배포 정상 09:23",
+      "note": "오늘 8커밋 · CI 초록 · 배포 정상 10:23",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "4579714929d9b0c0e8f0b5bd37c17eabc92da7ff",
-          "message": "Merge pull request #311 from munansa1003/claude/project-thread-tfm1b3",
-          "at": "2026-12-26T00:23:19Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/4579714929d9b0c0e8f0b5bd37c17eabc92da7ff"
+          "sha": "fcab90b0db84250ac9ca75bd9535391b6d035ed9",
+          "message": "Merge pull request #313 from munansa1003/claude/project-thread-1hi3jk",
+          "at": "2026-12-26T01:23:03Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/fcab90b0db84250ac9ca75bd9535391b6d035ed9"
+        },
+        {
+          "sha": "98cb52dfbfac1b3dfa41a63403bcde6080252cdf",
+          "message": "Merge pull request #312 from munansa1003/claude/project-thread-2yeztz",
+          "at": "2026-12-26T01:18:11Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/98cb52dfbfac1b3dfa41a63403bcde6080252cdf"
+        },
+        {
+          "sha": "dfca45596732229ed20ffa2ebbc88746c5237788",
+          "message": "docs: 재고 부족 수량 먼저 — 디자인 규칙 · 결정 · 할 일",
+          "at": "2026-12-26T00:54:39Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/dfca45596732229ed20ffa2ebbc88746c5237788"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51870344706",
-        "at": "2026-12-26T00:23:23Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51877015360",
+        "at": "2026-12-26T01:23:06Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-26T00:23:23.574Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/GgF1ePggxSMcregKP4wQn8c5sinQ"
+        "at": "2026-12-26T01:23:05.874Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/BbwmkK687mEt5jYbhmGUXy4n9q7T"
       },
       "activity": {
         "end": "2026-12-26",
-        "levels": "0023333303333003233300333331"
+        "levels": "0023333303333003233300333333"
       }
     },
     {
@@ -108,14 +120,14 @@
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "마지막 커밋 12/19 · CI 초록 · 배포 정상 10:11",
+      "note": "오늘 1커밋 · CI 초록 · 배포 정상 11:14",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
-          "sha": "49797075ce4c252b7523ec5fd60e2990da2d3466",
-          "message": "chore(screen): weekly refresh 2026-12-19T01:11:31Z",
-          "at": "2026-12-19T01:11:31Z",
-          "url": "https://github.com/munansa1003/us-value-lab/commit/49797075ce4c252b7523ec5fd60e2990da2d3466"
+          "sha": "fd5c5522798753a5598fde3e786b9fd0e5f48cc5",
+          "message": "chore(screen): weekly refresh 2026-12-26T02:14:02Z",
+          "at": "2026-12-26T02:14:02Z",
+          "url": "https://github.com/munansa1003/us-value-lab/commit/fd5c5522798753a5598fde3e786b9fd0e5f48cc5"
         }
       ],
       "ci": {
@@ -125,12 +137,12 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-19T01:11:34.719Z",
-        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/wEo5NL8wZxonoy61qhaM4KjPcCo7"
+        "at": "2026-12-26T02:14:06.150Z",
+        "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/43et8q8vSqWYPo8cCpKg3sV1HZ9r"
       },
       "activity": {
         "end": "2026-12-26",
-        "levels": "0000001232333103330220000000"
+        "levels": "0000001232333103330220000001"
       }
     },
     {
@@ -296,7 +308,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-26T01:17:28.423Z",
+  "lastRunAt": "2026-12-26T08:45:47.984Z",
   "sources": [
     {
       "source": "github",
