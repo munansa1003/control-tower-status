@@ -4,29 +4,41 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 12/26 · CI 초록 · 배포 정상 10:23",
+      "note": "오늘 32커밋 · CI 초록 · 배포 정상 11:48",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "fcab90b0db84250ac9ca75bd9535391b6d035ed9",
-          "message": "Merge pull request #313 from munansa1003/claude/project-thread-1hi3jk",
-          "at": "2026-12-26T01:23:03Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/fcab90b0db84250ac9ca75bd9535391b6d035ed9"
+          "sha": "45f5d069a48c678edc54f641fbc42998268d911b",
+          "message": "Merge pull request #318 from munansa1003/claude/project-thread-bnamb9",
+          "at": "2026-12-28T02:48:45Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/45f5d069a48c678edc54f641fbc42998268d911b"
+        },
+        {
+          "sha": "d06a0abc10db72e0e450aaf11592831cc390cf7e",
+          "message": "Merge pull request #317 from munansa1003/claude/project-thread-rvv7l2",
+          "at": "2026-12-28T02:28:17Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/d06a0abc10db72e0e450aaf11592831cc390cf7e"
+        },
+        {
+          "sha": "b44c2f1510439c47804f35e2756b66dc592694eb",
+          "message": "Merge remote-tracking branch 'origin/main' into claude/project-thread-bnamb9",
+          "at": "2026-12-28T02:26:13Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/b44c2f1510439c47804f35e2756b66dc592694eb"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/51877015360",
-        "at": "2026-12-26T01:23:06Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/52212217017",
+        "at": "2026-12-28T02:48:48Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-26T01:23:05.874Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/BbwmkK687mEt5jYbhmGUXy4n9q7T"
+        "at": "2026-12-28T02:48:48.561Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/HTNr1oPyVNKNrVRnS33PJ6ph7obc"
       },
       "activity": {
         "end": "2026-12-28",
-        "levels": "2333330333300323330033333300"
+        "levels": "---3330333300323330033333303"
       }
     },
     {
@@ -296,7 +308,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-27T22:56:55.082Z",
+  "lastRunAt": "2026-12-28T02:54:35.786Z",
   "sources": [
     {
       "source": "github",
