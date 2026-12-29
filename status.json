@@ -4,29 +4,29 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 20:23",
+      "note": "오늘 1커밋 · CI 초록 · 배포 정상 08:19",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "e192c7d2ac411dba6ace48b9d06fbf1305f92de9",
-          "message": "Merge pull request #329 from munansa1003/claude/project-thread-ok59dr",
-          "at": "2026-12-28T11:23:01Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/e192c7d2ac411dba6ace48b9d06fbf1305f92de9"
+          "sha": "ada8e9458377d04481d2cd205dba08599274f98b",
+          "message": "Merge pull request #330 from munansa1003/claude/project-thread-ok59dr",
+          "at": "2026-12-28T23:19:30Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/ada8e9458377d04481d2cd205dba08599274f98b"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/52284647935",
-        "at": "2026-12-28T11:23:05Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/52407146312",
+        "at": "2026-12-28T23:19:33Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-28T11:23:05.152Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/EdmfD8e5j8TBCCyjNRHJWFyVcFZ2"
+        "at": "2026-12-28T23:19:33.267Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/BSzspyfQJvioSPhLqyVUSLWjqCig"
       },
       "activity": {
         "end": "2026-12-29",
-        "levels": "---3303333003233300333333030"
+        "levels": "---3303333003233300333333031"
       }
     },
     {
@@ -159,29 +159,29 @@
       "id": "daniel-tracker",
       "name": "Body Plan",
       "status": "ok",
-      "note": "마지막 커밋 12/25 · CI 초록 · 배포 정상 18:09",
+      "note": "오늘 1커밋 · CI 초록 · 배포 정상 09:37",
       "repoUrl": "https://github.com/munansa1003/daniel-tracker",
       "commits": [
         {
-          "sha": "07156daa9a403d9dbd1563a1e579b795beb39aab",
-          "message": "Merge pull request #142 from munansa1003/claude/safety-net-step4a",
-          "at": "2026-12-25T09:09:21Z",
-          "url": "https://github.com/munansa1003/daniel-tracker/commit/07156daa9a403d9dbd1563a1e579b795beb39aab"
+          "sha": "64981e217cb74ccf18da59b6f2a2775751a69c91",
+          "message": "Merge pull request #143 from munansa1003/claude/friend-targets-step4b",
+          "at": "2026-12-29T00:37:14Z",
+          "url": "https://github.com/munansa1003/daniel-tracker/commit/64981e217cb74ccf18da59b6f2a2775751a69c91"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/daniel-tracker/actions/runs/51760581095",
-        "at": "2026-12-25T09:09:24Z"
+        "url": "https://github.com/munansa1003/daniel-tracker/actions/runs/52418364700",
+        "at": "2026-12-29T00:37:17Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-25T09:09:24.432Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/EvZ8jAHNLajRTUVdoQw1zvH1dPLG"
+        "at": "2026-12-29T00:37:17.198Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/E7BXaeEWjYZFvdhkkt4Gw7JYQ6Gd"
       },
       "activity": {
         "end": "2026-12-29",
-        "levels": "0330330020000000033322330000"
+        "levels": "0330330020000000033322330001"
       }
     },
     {
@@ -302,7 +302,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-28T22:38:04.392Z",
+  "lastRunAt": "2026-12-29T04:41:22.506Z",
   "sources": [
     {
       "source": "github",
