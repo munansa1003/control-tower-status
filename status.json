@@ -4,7 +4,7 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "오늘 22커밋 · CI 초록 · 배포 정상 17:33",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 17:33",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
@@ -12,18 +12,6 @@
           "message": "Merge pull request #331 from munansa1003/claude/project-thread-ok59dr",
           "at": "2026-12-29T08:33:21Z",
           "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/15f6a2be881f2347f22ffa4332602f8f0aafa648"
-        },
-        {
-          "sha": "6a770aa177312f5998f1f9cfb4961e9c7a58a480",
-          "message": "docs: PR 335 병합 기록",
-          "at": "2026-12-29T08:08:19Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/6a770aa177312f5998f1f9cfb4961e9c7a58a480"
-        },
-        {
-          "sha": "a14e038b721d108070d0863d05b993924de8b156",
-          "message": "main(기안 표 줄 단추 PR 335)을 받아들임",
-          "at": "2026-12-29T08:08:10Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/a14e038b721d108070d0863d05b993924de8b156"
         }
       ],
       "ci": {
@@ -37,8 +25,8 @@
         "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/7ahHu4ZoUVEgKChKgcwvvFinMEwN"
       },
       "activity": {
-        "end": "2026-12-29",
-        "levels": "---3303333003233300333333033"
+        "end": "2026-12-30",
+        "levels": "--33033330032333003333330330"
       }
     },
     {
@@ -61,8 +49,8 @@
         "at": "2026-12-25T09:09:01Z"
       },
       "activity": {
-        "end": "2026-12-29",
-        "levels": "0000030023101200300332330000"
+        "end": "2026-12-30",
+        "levels": "0000300231012003003323300000"
       }
     },
     {
@@ -90,8 +78,8 @@
         "url": "https://vercel.com/munansa-2761s-projects/control-tower/BGLTUWGJ9Sp11aKigCJgia55TiYh"
       },
       "activity": {
-        "end": "2026-12-29",
-        "levels": "0000000012003000000030000000"
+        "end": "2026-12-30",
+        "levels": "0000000120030000000300000000"
       }
     },
     {
@@ -112,8 +100,8 @@
         "state": "none"
       },
       "activity": {
-        "end": "2026-12-29",
-        "levels": "0000010002001333200130000000"
+        "end": "2026-12-30",
+        "levels": "0000100020013332001300000000"
       }
     },
     {
@@ -141,8 +129,8 @@
         "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/43et8q8vSqWYPo8cCpKg3sV1HZ9r"
       },
       "activity": {
-        "end": "2026-12-29",
-        "levels": "0001232333103330220000001000"
+        "end": "2026-12-30",
+        "levels": "0012323331033302200000010000"
       }
     },
     {
@@ -163,15 +151,15 @@
         "state": "none"
       },
       "activity": {
-        "end": "2026-12-29",
-        "levels": "0100000010000001000000100000"
+        "end": "2026-12-30",
+        "levels": "1000000100000010000001000000"
       }
     },
     {
       "id": "daniel-tracker",
       "name": "Body Plan",
       "status": "ok",
-      "note": "오늘 3커밋 · CI 초록 · 배포 정상 17:17",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 17:17",
       "repoUrl": "https://github.com/munansa1003/daniel-tracker",
       "commits": [
         {
@@ -179,18 +167,6 @@
           "message": "Merge pull request #145 from munansa1003/claude/hide-owner-features-step4c",
           "at": "2026-12-29T08:17:10Z",
           "url": "https://github.com/munansa1003/daniel-tracker/commit/6ac3bc3b6ae1c6362e2c826bc435c9af11d9314d"
-        },
-        {
-          "sha": "f956073b457f2e394bff44716239407ee11958dc",
-          "message": "친구에게 운영자 전용 기능 가리기 (4걸음 c)",
-          "at": "2026-12-29T05:51:01Z",
-          "url": "https://github.com/munansa1003/daniel-tracker/commit/f956073b457f2e394bff44716239407ee11958dc"
-        },
-        {
-          "sha": "64981e217cb74ccf18da59b6f2a2775751a69c91",
-          "message": "Merge pull request #143 from munansa1003/claude/friend-targets-step4b",
-          "at": "2026-12-29T00:37:14Z",
-          "url": "https://github.com/munansa1003/daniel-tracker/commit/64981e217cb74ccf18da59b6f2a2775751a69c91"
         }
       ],
       "ci": {
@@ -204,8 +180,8 @@
         "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/2UYKCcBvCWB1W9viqevsFusf5NWF"
       },
       "activity": {
-        "end": "2026-12-29",
-        "levels": "0330330020000000033322330002"
+        "end": "2026-12-30",
+        "levels": "3303300200000000333223300020"
       }
     },
     {
@@ -226,7 +202,7 @@
         "state": "none"
       },
       "activity": {
-        "end": "2026-12-29",
+        "end": "2026-12-30",
         "levels": "0000000000000000000000000000"
       }
     },
@@ -253,8 +229,8 @@
         "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/4dvPDekwYpWknRXzE8ki152kS88k"
       },
       "activity": {
-        "end": "2026-12-29",
-        "levels": "0000000000000000233220000000"
+        "end": "2026-12-30",
+        "levels": "0000000000000002332200000000"
       }
     },
     {
@@ -282,34 +258,34 @@
         "url": "https://vercel.com/munansa-2761s-projects/jjj-family-acb/4bUhJjztN2GjG2C2CzwN8Ftw44Sd"
       },
       "activity": {
-        "end": "2026-12-29",
-        "levels": "0000000002000000000000010000"
+        "end": "2026-12-30",
+        "levels": "0000000020000000000000100000"
       }
     },
     {
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 5커밋 · 배포 정상 16:51",
+      "note": "오늘 3커밋 · 배포 정상 06:11",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "a47eae407cc3a75682d4bfe96fa3be5aa3c7616a",
-          "message": "chore(news): 2026-12-29 석간 자동 생성",
-          "at": "2026-12-29T07:51:48Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/a47eae407cc3a75682d4bfe96fa3be5aa3c7616a"
+          "sha": "1d1dd14f81b8430a43358ce6b3e1e79a441d4307",
+          "message": "chore(news): 2026-12-30 확정판 자동 생성",
+          "at": "2026-12-29T21:11:16Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/1d1dd14f81b8430a43358ce6b3e1e79a441d4307"
         },
         {
-          "sha": "a2797fd17061c321abe00f5022765c31e34e6073",
-          "message": "chore(news): 2026-12-29 석간 자동 생성",
-          "at": "2026-12-29T07:21:28Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/a2797fd17061c321abe00f5022765c31e34e6073"
+          "sha": "48fac5509260d7c9d6080bcd9dee2721f37b2eb9",
+          "message": "chore(news): 2026-12-30 다이제스트 자동 생성",
+          "at": "2026-12-29T19:21:38Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/48fac5509260d7c9d6080bcd9dee2721f37b2eb9"
         },
         {
-          "sha": "5e1eb88312c971c1246cfee9a4f0fddfe0c299c4",
-          "message": "chore(news): 2026-12-29 확정판 자동 생성",
-          "at": "2026-12-28T21:11:30Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/5e1eb88312c971c1246cfee9a4f0fddfe0c299c4"
+          "sha": "e610002fe249a17c5b1c54da29d51ebc6b792dcf",
+          "message": "chore(news): 2026-12-30 다이제스트 자동 생성",
+          "at": "2026-12-29T18:41:44Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/e610002fe249a17c5b1c54da29d51ebc6b792dcf"
         }
       ],
       "ci": {
@@ -317,16 +293,16 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-29T07:51:51.353Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/H1EZWTUUgywMYcEUKDU353kGsyz5"
+        "at": "2026-12-29T21:11:19.938Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/9NxFZBd7qs9rcR7H5jAdRKKdJjht"
       },
       "activity": {
-        "end": "2026-12-29",
-        "levels": "3333333333213222221223322233"
+        "end": "2026-12-30",
+        "levels": "3333333332132222212233222332"
       }
     }
   ],
-  "lastRunAt": "2026-12-29T13:39:33.526Z",
+  "lastRunAt": "2026-12-29T21:17:15.280Z",
   "sources": [
     {
       "source": "github",
