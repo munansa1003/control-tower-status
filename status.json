@@ -4,29 +4,29 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 15:13",
+      "note": "오늘 1커밋 · CI 초록 · 배포 정상 08:02",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "28089fc9827e051b1947e4e163e26d6892b13d5e",
-          "message": "Merge pull request #341 from munansa1003/claude/project-thread-nnvaki-sheet-paper",
-          "at": "2026-12-30T06:13:53Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/28089fc9827e051b1947e4e163e26d6892b13d5e"
+          "sha": "1f4bd99a078954977f5a5d77830ab9baf584841c",
+          "message": "Merge pull request #342 from munansa1003/claude/project-thread-nnvaki-sheet-server",
+          "at": "2026-12-30T23:02:52Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/1f4bd99a078954977f5a5d77830ab9baf584841c"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/52692926164",
-        "at": "2026-12-30T06:13:56Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/52858328833",
+        "at": "2026-12-30T23:02:56Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-30T06:13:56.289Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/CR5H5pMhYeudyPx439vHNwC2ipke"
+        "at": "2026-12-30T23:02:56.127Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/F2JBThoRffpBbE5WzoPVayNFRmGW"
       },
       "activity": {
         "end": "2026-12-31",
-        "levels": "--30333300323330033333303330"
+        "levels": "--30333300323330033333303331"
       }
     },
     {
@@ -137,14 +137,14 @@
       "id": "weekly-reports",
       "name": "Weekly Reports",
       "status": "ok",
-      "note": "마지막 커밋 12/24",
+      "note": "오늘 1커밋",
       "repoUrl": "https://github.com/munansa1003/weekly-reports",
       "commits": [
         {
-          "sha": "3212dc30421e07cff92efb299b90c67dcf7dfb18",
-          "message": "docs: 주간 개발 리포트 2026-12-24",
-          "at": "2026-12-23T23:18:12Z",
-          "url": "https://github.com/munansa1003/weekly-reports/commit/3212dc30421e07cff92efb299b90c67dcf7dfb18"
+          "sha": "80f489105648d6e0585816fac0b2f0889953b197",
+          "message": "docs: 주간 개발 리포트 2026-12-31",
+          "at": "2026-12-30T23:21:45Z",
+          "url": "https://github.com/munansa1003/weekly-reports/commit/80f489105648d6e0585816fac0b2f0889953b197"
         }
       ],
       "ci": {
@@ -152,7 +152,7 @@
       },
       "activity": {
         "end": "2026-12-31",
-        "levels": "0000001000000100000010000000"
+        "levels": "0000001000000100000010000001"
       }
     },
     {
@@ -266,14 +266,26 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "마지막 커밋 어제 · 배포 정상 16:51",
+      "note": "오늘 3커밋 · 배포 정상 06:11",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "6f3b7b7d7b58549ab30b9049715c104c98eb799b",
-          "message": "chore(news): 2026-12-30 석간 자동 생성",
-          "at": "2026-12-30T07:51:30Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/6f3b7b7d7b58549ab30b9049715c104c98eb799b"
+          "sha": "66b3c6ee84e2f03f7dc3bfb3d62f57495f68d2d5",
+          "message": "chore(news): 2026-12-31 확정판 자동 생성",
+          "at": "2026-12-30T21:11:11Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/66b3c6ee84e2f03f7dc3bfb3d62f57495f68d2d5"
+        },
+        {
+          "sha": "2f2e367af95c7cabf1b5f4062a6dc043ddcf127d",
+          "message": "chore(news): 2026-12-31 다이제스트 자동 생성",
+          "at": "2026-12-30T19:21:42Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/2f2e367af95c7cabf1b5f4062a6dc043ddcf127d"
+        },
+        {
+          "sha": "237a26b8d6be76b2f434d7be49f05a4bc69fc28e",
+          "message": "chore(news): 2026-12-31 다이제스트 자동 생성",
+          "at": "2026-12-30T18:41:49Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/237a26b8d6be76b2f434d7be49f05a4bc69fc28e"
         }
       ],
       "ci": {
@@ -281,16 +293,16 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-30T07:51:34.549Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/4SRux98m7A5pMxhi6tpL7cDjxwZS"
+        "at": "2026-12-30T21:11:14.731Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/2uaeWiQNyAcLSKbWf3EVi5Aedvej"
       },
       "activity": {
         "end": "2026-12-31",
-        "levels": "3333333321322222122332223330"
+        "levels": "3333333321322222122332223332"
       }
     }
   ],
-  "lastRunAt": "2026-12-30T17:44:13.436Z",
+  "lastRunAt": "2026-12-30T23:43:36.430Z",
   "sources": [
     {
       "source": "github",
