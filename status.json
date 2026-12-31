@@ -4,53 +4,65 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "오늘 1커밋 · CI 초록 · 배포 정상 08:02",
+      "note": "오늘 13커밋 · CI 초록 · 배포 정상 11:08",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "1f4bd99a078954977f5a5d77830ab9baf584841c",
-          "message": "Merge pull request #342 from munansa1003/claude/project-thread-nnvaki-sheet-server",
-          "at": "2026-12-30T23:02:52Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/1f4bd99a078954977f5a5d77830ab9baf584841c"
+          "sha": "cf3e6b876330dedc4e37c4744265e5721364633e",
+          "message": "Merge pull request #344 from munansa1003/claude/project-thread-jowdf9",
+          "at": "2026-12-31T02:08:09Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/cf3e6b876330dedc4e37c4744265e5721364633e"
+        },
+        {
+          "sha": "a94070b5a853c80adfbc02ffd83d1732f60f8ef4",
+          "message": "별지 고치기의 남은 작은 지적 둘을 고치고, 고치는 동안의 % 창을 시험함",
+          "at": "2026-12-31T01:26:48Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/a94070b5a853c80adfbc02ffd83d1732f60f8ef4"
+        },
+        {
+          "sha": "4991abcbbe02aee17800e9f47494ef4f4ae05ca9",
+          "message": "Merge remote-tracking branch 'origin/main' into claude/project-thread-jowdf9",
+          "at": "2026-12-31T01:21:01Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/4991abcbbe02aee17800e9f47494ef4f4ae05ca9"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/52858328833",
-        "at": "2026-12-30T23:02:56Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/52883931482",
+        "at": "2026-12-31T02:08:12Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-30T23:02:56.127Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/F2JBThoRffpBbE5WzoPVayNFRmGW"
+        "at": "2026-12-31T02:08:13.338Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/233247fu6zAvLfDcQdx8rvCUVava"
       },
       "activity": {
         "end": "2026-12-31",
-        "levels": "--30333300323330033333303331"
+        "levels": "---0333300323330033333303333"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "마지막 커밋 12/25 · CI 초록",
+      "note": "오늘 1커밋 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
-          "sha": "f3a099b3624cb077ccd8fad340015236769f4d79",
-          "message": "feat(백업): 어디서 멈춰도 흔적이 남고, 첨부는 지문으로 보고, 복구 연습은 가짜 방에서 한다",
-          "at": "2026-12-25T09:08:27Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/f3a099b3624cb077ccd8fad340015236769f4d79"
+          "sha": "fb04466f9b0041ead26a0b49b49dda4039aa1a0b",
+          "message": "feat(주문서): 관리자가 취소된 번호를 뒤에서부터 지운다 — 지운 번호는 다시 나온다",
+          "at": "2026-12-31T02:30:22Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/fb04466f9b0041ead26a0b49b49dda4039aa1a0b"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/51760532027",
-        "at": "2026-12-25T09:09:01Z"
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/52888841441",
+        "at": "2026-12-31T02:46:47Z"
       },
       "activity": {
         "end": "2026-12-31",
-        "levels": "0003002310120030033233000000"
+        "levels": "0003002310120030033233000001"
       }
     },
     {
@@ -302,7 +314,7 @@
       }
     }
   ],
-  "lastRunAt": "2026-12-30T23:43:36.430Z",
+  "lastRunAt": "2026-12-31T06:42:50.568Z",
   "sources": [
     {
       "source": "github",
