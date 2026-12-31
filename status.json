@@ -266,14 +266,26 @@
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "마지막 커밋 어제 · 배포 정상 06:11",
+      "note": "오늘 3커밋 · 배포 정상 06:11",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
-          "sha": "66b3c6ee84e2f03f7dc3bfb3d62f57495f68d2d5",
-          "message": "chore(news): 2026-12-31 확정판 자동 생성",
-          "at": "2026-12-30T21:11:11Z",
-          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/66b3c6ee84e2f03f7dc3bfb3d62f57495f68d2d5"
+          "sha": "6938159e5fa8533ad03f7511da9c75c114a8d155",
+          "message": "chore(news): 2027-01-01 확정판 자동 생성",
+          "at": "2026-12-31T21:11:26Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/6938159e5fa8533ad03f7511da9c75c114a8d155"
+        },
+        {
+          "sha": "61ec83f8ed5de975d3033bf39d0c3262742700ef",
+          "message": "chore(news): 2027-01-01 다이제스트 자동 생성",
+          "at": "2026-12-31T19:21:41Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/61ec83f8ed5de975d3033bf39d0c3262742700ef"
+        },
+        {
+          "sha": "cc82d892896dce1894b94d98942d6987bd950fff",
+          "message": "chore(news): 2027-01-01 다이제스트 자동 생성",
+          "at": "2026-12-31T18:41:37Z",
+          "url": "https://github.com/munansa1003/Daniel-daily-news/commit/cc82d892896dce1894b94d98942d6987bd950fff"
         }
       ],
       "ci": {
@@ -281,16 +293,16 @@
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-30T21:11:14.731Z",
-        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/2uaeWiQNyAcLSKbWf3EVi5Aedvej"
+        "at": "2026-12-31T21:11:30.624Z",
+        "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/4bs4VCrS639BvkPn5e1xMaEKLqJY"
       },
       "activity": {
         "end": "2027-01-01",
-        "levels": "3333333213222221223322233320"
+        "levels": "3333333213222221223322233322"
       }
     }
   ],
-  "lastRunAt": "2026-12-31T15:24:05.227Z",
+  "lastRunAt": "2026-12-31T21:55:10.561Z",
   "sources": [
     {
       "source": "github",
