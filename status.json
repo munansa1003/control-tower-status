@@ -4,29 +4,41 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 11:08",
+      "note": "오늘 11커밋 · CI 초록 · 배포 정상 19:10",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "cf3e6b876330dedc4e37c4744265e5721364633e",
-          "message": "Merge pull request #344 from munansa1003/claude/project-thread-jowdf9",
-          "at": "2026-12-31T02:08:09Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/cf3e6b876330dedc4e37c4744265e5721364633e"
+          "sha": "c4e62019463d614f879341df76a4c932042dd3e1",
+          "message": "Merge pull request #348 from munansa1003/claude/project-thread-rjiac2",
+          "at": "2027-01-01T10:10:41Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/c4e62019463d614f879341df76a4c932042dd3e1"
+        },
+        {
+          "sha": "e2f07417ec6e1a62f81dde9e4d232ea270faa230",
+          "message": "docs: PR 348 감사 지적과 고친 것 기록, API 35 배포 표시",
+          "at": "2027-01-01T09:38:29Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/e2f07417ec6e1a62f81dde9e4d232ea270faa230"
+        },
+        {
+          "sha": "ab700167a9dd7935ff794ecebc045de917bfa642",
+          "message": "fix(app): 본문 따라가기 감사 지적 7건 (PR 348) — 창 둘에서 고친 본문 지키기, 짝 고르는 사이 사라진 품목",
+          "at": "2027-01-01T09:38:29Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/ab700167a9dd7935ff794ecebc045de917bfa642"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/52883931482",
-        "at": "2026-12-31T02:08:12Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/53123806978",
+        "at": "2027-01-01T10:10:44Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2026-12-31T02:08:13.338Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/233247fu6zAvLfDcQdx8rvCUVava"
+        "at": "2027-01-01T10:10:44.202Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/YvxaXbt5GJfGdWNdbWVNwnfMYLUq"
       },
       "activity": {
         "end": "2027-01-01",
-        "levels": "--03333003233300333333033330"
+        "levels": "--03333003233300333333033333"
       }
     },
     {
@@ -302,7 +314,7 @@
       }
     }
   ],
-  "lastRunAt": "2027-01-01T02:49:28.900Z",
+  "lastRunAt": "2027-01-01T11:20:16.680Z",
   "sources": [
     {
       "source": "github",
