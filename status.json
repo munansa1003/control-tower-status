@@ -4,53 +4,53 @@
       "id": "dyp-proto-team",
       "name": "Proto Team",
       "status": "ok",
-      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 19:10",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 19:55",
       "repoUrl": "https://github.com/munansa1003/DYP_Proto_Team",
       "commits": [
         {
-          "sha": "c4e62019463d614f879341df76a4c932042dd3e1",
-          "message": "Merge pull request #348 from munansa1003/claude/project-thread-rjiac2",
-          "at": "2027-01-01T10:10:41Z",
-          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/c4e62019463d614f879341df76a4c932042dd3e1"
+          "sha": "398aba359cd4cb09cb28ff74c21b45820b15246c",
+          "message": "Merge pull request #352 from munansa1003/claude/project-thread-rjiac2",
+          "at": "2027-01-02T10:55:09Z",
+          "url": "https://github.com/munansa1003/DYP_Proto_Team/commit/398aba359cd4cb09cb28ff74c21b45820b15246c"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/53123807003",
-        "at": "2027-01-01T10:10:44Z"
+        "url": "https://github.com/munansa1003/DYP_Proto_Team/actions/runs/53287465694",
+        "at": "2027-01-02T10:55:12Z"
       },
       "deploy": {
         "state": "READY",
-        "at": "2027-01-01T10:10:44.202Z",
-        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/YvxaXbt5GJfGdWNdbWVNwnfMYLUq"
+        "at": "2027-01-02T10:55:12.847Z",
+        "url": "https://vercel.com/munansa-2761s-projects/dyp-proto-team/5r4axKQLSFB21bfw5GTXFEWxMSvU"
       },
       "activity": {
-        "end": "2027-01-02",
-        "levels": "-033330032333003333330333330"
+        "end": "2027-01-03",
+        "levels": "--33300323330033333303333330"
       }
     },
     {
       "id": "piston-issues",
       "name": "Piston Issues",
       "status": "ok",
-      "note": "마지막 커밋 2026/12/31 · CI 초록",
+      "note": "마지막 커밋 어제 · CI 초록",
       "repoUrl": "https://github.com/munansa1003/piston-issues",
       "commits": [
         {
-          "sha": "fb04466f9b0041ead26a0b49b49dda4039aa1a0b",
-          "message": "feat(주문서): 관리자가 취소된 번호를 뒤에서부터 지운다 — 지운 번호는 다시 나온다",
-          "at": "2026-12-31T02:30:22Z",
-          "url": "https://github.com/munansa1003/piston-issues/commit/fb04466f9b0041ead26a0b49b49dda4039aa1a0b"
+          "sha": "cee3940c14e3186aff35c0d8911f108512e35f63",
+          "message": "feat(주문서): [번호 따기] 를 누르면 번호가 바로 나온다",
+          "at": "2027-01-02T10:33:09Z",
+          "url": "https://github.com/munansa1003/piston-issues/commit/cee3940c14e3186aff35c0d8911f108512e35f63"
         }
       ],
       "ci": {
         "state": "success",
-        "url": "https://github.com/munansa1003/piston-issues/actions/runs/52888841441",
-        "at": "2026-12-31T02:46:47Z"
+        "url": "https://github.com/munansa1003/piston-issues/actions/runs/53286811377",
+        "at": "2027-01-02T10:48:50Z"
       },
       "activity": {
-        "end": "2027-01-02",
-        "levels": "0300231012003003323300000100"
+        "end": "2027-01-03",
+        "levels": "3002310120030033233000001020"
       }
     },
     {
@@ -78,8 +78,8 @@
         "url": "https://vercel.com/munansa-2761s-projects/control-tower/BGLTUWGJ9Sp11aKigCJgia55TiYh"
       },
       "activity": {
-        "end": "2027-01-02",
-        "levels": "0000120030000000300000000000"
+        "end": "2027-01-03",
+        "levels": "0001200300000003000000000000"
       }
     },
     {
@@ -100,15 +100,15 @@
         "state": "none"
       },
       "activity": {
-        "end": "2027-01-02",
-        "levels": "0100020013332001300000000000"
+        "end": "2027-01-03",
+        "levels": "1000200133320013000000000000"
       }
     },
     {
       "id": "us-value-lab",
       "name": "US Value Lab",
       "status": "ok",
-      "note": "오늘 1커밋 · CI 초록 · 배포 정상 11:38",
+      "note": "마지막 커밋 어제 · CI 초록 · 배포 정상 11:38",
       "repoUrl": "https://github.com/munansa1003/us-value-lab",
       "commits": [
         {
@@ -129,8 +129,8 @@
         "url": "https://vercel.com/munansa-2761s-projects/us-value-lab/GwetaeDPmQwMjF6cxfynKrZLYX6a"
       },
       "activity": {
-        "end": "2027-01-02",
-        "levels": "2323331033302200000010000001"
+        "end": "2027-01-03",
+        "levels": "3233310333022000000100000010"
       }
     },
     {
@@ -151,8 +151,8 @@
         "state": "none"
       },
       "activity": {
-        "end": "2027-01-02",
-        "levels": "0000100000010000001000000100"
+        "end": "2027-01-03",
+        "levels": "0001000000100000010000001000"
       }
     },
     {
@@ -180,8 +180,8 @@
         "url": "https://vercel.com/munansa-2761s-projects/daniel-tracker/7HoxonziXmsZDLY9HW4btu8K8YEp"
       },
       "activity": {
-        "end": "2027-01-02",
-        "levels": "3300200000000333223300033000"
+        "end": "2027-01-03",
+        "levels": "3002000000003332233000330000"
       }
     },
     {
@@ -202,7 +202,7 @@
         "state": "none"
       },
       "activity": {
-        "end": "2027-01-02",
+        "end": "2027-01-03",
         "levels": "0000000000000000000000000000"
       }
     },
@@ -229,8 +229,8 @@
         "url": "https://vercel.com/munansa-2761s-projects/jaegyeong-study/4dvPDekwYpWknRXzE8ki152kS88k"
       },
       "activity": {
-        "end": "2027-01-02",
-        "levels": "0000000000002332200000000000"
+        "end": "2027-01-03",
+        "levels": "0000000000023322000000000000"
       }
     },
     {
@@ -258,15 +258,15 @@
         "url": "https://vercel.com/munansa-2761s-projects/jjj-family-acb/4bUhJjztN2GjG2C2CzwN8Ftw44Sd"
       },
       "activity": {
-        "end": "2027-01-02",
-        "levels": "0000020000000000000100000000"
+        "end": "2027-01-03",
+        "levels": "0000200000000000001000000000"
       }
     },
     {
       "id": "daniel-daily-news",
       "name": "Daily News",
       "status": "ok",
-      "note": "오늘 1커밋 · 배포 정상 03:48",
+      "note": "마지막 커밋 어제 · 배포 정상 03:48",
       "repoUrl": "https://github.com/munansa1003/Daniel-daily-news",
       "commits": [
         {
@@ -285,12 +285,12 @@
         "url": "https://vercel.com/munansa-2761s-projects/daniel-daily-news/BoXNZf1b9Qmh8j8NuKTUubAkHcDL"
       },
       "activity": {
-        "end": "2027-01-02",
-        "levels": "3333332132222212233222333221"
+        "end": "2027-01-03",
+        "levels": "3333321322222122332223332210"
       }
     }
   ],
-  "lastRunAt": "2027-01-02T07:52:08.970Z",
+  "lastRunAt": "2027-01-02T15:26:57.582Z",
   "sources": [
     {
       "source": "github",
